@@ -1,0 +1,802 @@
+[
+  {
+    "id": "0001",
+    "text": "nonspecific pulmonary nodules, pulmonary nodules. nonspecific pulmonary nodules with a diameter of 4 mm were observed in both lungs, the largest of which was in the superior segment of the lower lobe of the right lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0002",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0003",
+    "text": "covid-19 pneumonia. the appearance is consistent with the findings of a covid-19 pneumonia pneumonia with an air opacity of 8x5 mm in the superior segment of the left lung upper lobe.",
+    "n_masks": 1
+  },
+  {
+    "id": "0004",
+    "text": "no findings. pericardial thickening-effusion was not detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0005",
+    "text": "no findings. no pathological increase in wall thickness was detected in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0006",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0007",
+    "text": "no findings. no dilatation was detected in the thoracic aorta.",
+    "n_masks": 0
+  },
+  {
+    "id": "0008",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0009",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0010",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0011",
+    "text": "covid-19 pneumonia. the ground-glass opacity in the right lung base, which is evaluated in favor of covid-19 pneumonia, is observed in the first place of the study, and it is also present in the previous examination.",
+    "n_masks": 1
+  },
+  {
+    "id": "0012",
+    "text": "covid-19 pneumonia. when examined in the lung parenchyma window; there are findings consistent with cavitary lesions in the right lung upper lobe posterior segment, lower lobe superior segment, left lung upper lobe inferior lingular segment and lower lobe posterobasal segment, and are stable according to the previous examination.",
+    "n_masks": 1
+  },
+  {
+    "id": "0013",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0014",
+    "text": "no findings. no pathological increase in wall thickness was detected in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0015",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0016",
+    "text": "patchy ground glass densities. in the evaluation of both lung parenchyma; patchy ground glass densities are observed in the upper lobe of the right lung, the middle lobe and lower lobes of the right lung, the upper lobe of the left lung and the lingular segment of the left lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0017",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0018",
+    "text": "covid-19 pneumonia. the appearance is consistent with cavitary lesions in the left upper lobe of the lung, which can also be observed in the previous examination of the patient.",
+    "n_masks": 1
+  },
+  {
+    "id": "0019",
+    "text": "no findings. no pathological increase in wall thickness was observed in the esophagus.",
+    "n_masks": 0
+  },
+  {
+    "id": "0020",
+    "text": "patchy ground glass densities. when examined in the lung parenchyma window; patchy ground glass densities are observed in the lower lobe of the left lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0021",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0022",
+    "text": ". covid-19 pneumonia. the ground-glass opacity in the right lung lower lobe superior segment, which was also observed in the previous examination, is not observed in the current examination.",
+    "n_masks": 1
+  },
+  {
+    "id": "0023",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0024",
+    "text": "crazy pavingy pattern, ground glass densities. in the evaluation of both lung parenchyma; ground glass densities and crazy pavingy pattern are observed in the right lung lower lobe superior and basal segment, and in the left lung lower lobe posterobasal segment.",
+    "n_masks": 1
+  },
+  {
+    "id": "0025",
+    "text": "no findings. no pathological increase in wall thickness was detected in the thoracic esophagus.",
+    "n_masks": 0
+  },
+  {
+    "id": "0026",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0027",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0028",
+    "text": "consolidation areas, crazy paving pattern, frosted glass areas. when examined in the lung parenchyma window; in both lungs, consolidation areas with frosted glass areas and crazy paving pattern are observed, mostly in the lower lobe of the left lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0029",
+    "text": "no findings. no pathological increase in wall thickness was observed in the esophagus.",
+    "n_masks": 0
+  },
+  {
+    "id": "0030",
+    "text": "no findings. no pathological increase in wall thickness was detected in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0031",
+    "text": "pulmonary nodules, branches with buds. branches with buds are seen in the lower lobe of the right lung and the upper lobe of the left lung. pulmonary nodules, some of which are calcified, are observed in both lungs, the largest of which is in the superior segment of the left lung lower lobe, and the longest diameter is approximately 6 mm.",
+    "n_masks": 1
+  },
+  {
+    "id": "0032",
+    "text": "consolidation areas, bud branch appearance-acinar opacities. consolidation areas in the right lung upper lobe posterior segment, right lung lower lobe postrobasal - laterobasal segment and bud branch appearance-acinar opacities were observed in the right lung upper lobe, both lung lower lobes and left lung upper lobe apicoposterior segment.",
+    "n_masks": 1
+  },
+  {
+    "id": "0033",
+    "text": "patchy ground glass densities. when examined in the lung parenchyma window; patchy ground glass densities are observed in the superior and basal segments of the lower lobe of the left lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0034",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0035",
+    "text": "consolidation areas. consolidation areas are most prominently observed in the lower lobe of the right lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0036",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0037",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0038",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0039",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0040",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0041",
+    "text": ". covid-19 pneumonia, nodular consolidation. in the right lung upper lobe posterior segment, there is an area of increase in density consistent with nodular consolidation, which is observed in air bronchograms, and is stable according to the previous examination. in the right lung upper lobe posterior segment, there is an area of increase in density consistent with the newly developed nodular consolidation, which was not observed in the previous examination.",
+    "n_masks": 1
+  },
+  {
+    "id": "0042",
+    "text": "consolidation areas, patchy ground-glass densities, air bronchograms. in the current examination, there are patchy ground-glass densities in the right lung upper lobe posterior, lower lobe superior and basal segments, and left lung upper lobe apicoposterior and lower lobe superior segments, in which air bronchograms are also observed, and consolidation areas are observed in the right lung upper lobe posterior and lower lobe superior.",
+    "n_masks": 1
+  },
+  {
+    "id": "0043",
+    "text": "cto. cto slightly increased in favor of the heart.",
+    "n_masks": 1
+  },
+  {
+    "id": "0044",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0045",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0046",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0047",
+    "text": "ground-glass infiltration areas. in the current examination, newly emerged ground-glass infiltration areas were observed in the left lung upper lobe lingular and lower lobe basal segment.",
+    "n_masks": 1
+  },
+  {
+    "id": "0048",
+    "text": "no findings. no pathological increase in wall thickness was detected in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0049",
+    "text": "covid-19 pneumonia. the findings are consistent with covid-19 pneumonia.",
+    "n_masks": 1
+  },
+  {
+    "id": "0050",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0051",
+    "text": "c. covid-19 pneumonia, ground glass opacities. in the right lung upper lobe posterior segment, lower lobe superior segment, and left lung lower lobe posterobasal segment, ground glass opacities that can be seen as crazy paving pattern are observed, and the appearance is suspicious for covid-19 pneumonia.",
+    "n_masks": 1
+  },
+  {
+    "id": "0052",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0053",
+    "text": "cylindrical bronchiectasis, cylindrical bronchiectasis appearance. there is also a cylindrical bronchiectasis appearance in the posterior segment of the right lung upper lobe.",
+    "n_masks": 1
+  },
+  {
+    "id": "0054",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0055",
+    "text": "no findings. no dilatation was detected in the thoracic aorta.",
+    "n_masks": 0
+  },
+  {
+    "id": "0056",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0057",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0058",
+    "text": "covid-19 pneumonia. when examined in the lung parenchyma window; there are findings consistent with the cavitary area in the upper lobe of the right lung, which was also observed in the previous examination, and an increase in the size of the findings was noted.",
+    "n_masks": 1
+  },
+  {
+    "id": "0059",
+    "text": "no findings. no pathological increase in wall thickness was detected in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0060",
+    "text": "consolidation areas, ground glass areas, air bronchograms. consolidation areas in the right lung upper lobe posterior segment, lower lobe superior segment and left lung lower lobe have air bronchograms and sometimes accompanied by ground glass areas.",
+    "n_masks": 1
+  },
+  {
+    "id": "0061",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0062",
+    "text": "consolidation areas, ground glass areas, air bronchograms. consolidation areas in the lower lobes of both lungs and ground glass areas are observed in the lower lobe of the left lung, and there are air bronchograms in the lower lobes of both lungs.",
+    "n_masks": 1
+  },
+  {
+    "id": "0063",
+    "text": "calcified atheroma plaques. calcified atheroma plaques are observed on the walls of the thoracic aorta and coronary vascular structures.",
+    "n_masks": 1
+  },
+  {
+    "id": "0064",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0065",
+    "text": "consolidation. consolidation is observed in the posterior segment of the right lung upper lobe.",
+    "n_masks": 1
+  },
+  {
+    "id": "0066",
+    "text": "infection, ground glass areas, consolidation. consolidation in the lower lobe of the right lung and ground glass areas in the periphery are observed in the lower lobe of the left lung. the described findings were evaluated in favor of the heart in the first plan. in the first examination of the patient, it was understood that the findings observed in the lower lobe of the right lung and the lower lobe of the left lung were ground glass areas, and consolidation developed in the lower lobe of the right lung. in the patient known to have a reduced heart size, the findings described are more prominent.",
+    "n_masks": 1
+  },
+  {
+    "id": "0067",
+    "text": "consolidation areas,covid-19 pneumonia. in the right lung upper lobe posterior, there are consolidation areas in the periphery and central-peripheral location, and the appearance is compatible with covid-19 pneumonia.",
+    "n_masks": 1
+  },
+  {
+    "id": "0068",
+    "text": "patchy ground glass densities. when examined in the lung parenchyma window; patchy ground glass densities are observed in the upper lobe of the right lung and the lower lobe of the left lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0069",
+    "text": "covid-19 pneumonia, ground glass opacities. when examined in the lung parenchyma window; ground glass opacities are observed in the right lung upper lobe posterior segment and left lung lower lobe superior segment, and it is highly suspicious for covid-19 pneumonia.",
+    "n_masks": 1
+  },
+  {
+    "id": "0070",
+    "text": "crazy paving appearance, ground glass densities. in the evaluation of both lung parenchyma; ground glass densities and crazy paving appearance are observed in the posterobasal segment of the left lung lower lobe.",
+    "n_masks": 1
+  },
+  {
+    "id": "0071",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0072",
+    "text": "centriacinar nodular density increases. in the right lung upper lobe posterior, lower lobe superior, and lower lobe posterobasal segment, left lung lower lobe superior, lower lobe mediobasal segment, and upper lobe inferior lingular segment, there are centriacinar nodular density increases characterized by a budding tree view.",
+    "n_masks": 1
+  },
+  {
+    "id": "0073",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0074",
+    "text": "covid-19 infection. when the lung parenchyma window is examined; diffuse density increases are observed in the right lung upper lobe anterior and posterior, and in the left lung upper lobe anterior and apicoposterior segments, which are consistent with the findings in the covid-19 infection.",
+    "n_masks": 1
+  },
+  {
+    "id": "0075",
+    "text": "ground glass areas, consolidation, pneumonic infiltration. consolidation areas are observed in the right lung upper lobe posterior segment, lower lobe superior segment and left lung lower lobe. ground glass areas are observed in the periphery of the lung parenchyma in the basal segments of the lower lobe of the right lung, and it is evaluated in favor of pneumonic infiltration.",
+    "n_masks": 1
+  },
+  {
+    "id": "0076",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0077",
+    "text": "olfection, ground-glass densities. in the evaluation of both lung parenchyma; ground-glass densities in the posterior segment of the upper lobe of the right lung and the anterior segment of the upper lobe of the left lung and the lingular segment of the left lung upper lobe, and an oval-shaped finding in the neighborhood of the consolidation area in the right lung lower lobe superior segment, which may be compatible with theol enlargement of the lung, were observed. .",
+    "n_masks": 2
+  },
+  {
+    "id": "0078",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0079",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0080",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0081",
+    "text": "suspicious ground-glass opacity. in the left lung, a suspicious ground-glass opacity is observed in the upper lobe apicoposterior segment.",
+    "n_masks": 1
+  },
+  {
+    "id": "0082",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0083",
+    "text": "calcific nodule. a calcific nodule with a diameter of 3 mm is observed in the posterior segment of the right lung upper lobe.",
+    "n_masks": 1
+  },
+  {
+    "id": "0084",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0085",
+    "text": "2-3 stones, stones. there are 2-3 stones in the lower lobe of the right lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0086",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0087",
+    "text": "covid-19 pneumonia. the ground-glass opacity in the right lung base, which was also observed in the previous examination, is consistent with the findings of the covid-19 pneumonia in the current examination.",
+    "n_masks": 1
+  },
+  {
+    "id": "0088",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0089",
+    "text": "consolidation areas, bronchial infarction, ground glass densities. consolidation areas are observed in the right lung upper lobe posterior and lower lobe superior segment, and the appearance is compatible with bronchial infarction or ground glass densities.",
+    "n_masks": 1
+  },
+  {
+    "id": "0090",
+    "text": "diffuse most prominent lobulated appearance, pericardial effusion, pericardial effusion-thickening. pericardial effusion-thickening is observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0091",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0092",
+    "text": "no findings. no pathological increase in wall thickness was detected in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0093",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0094",
+    "text": "no findings. no dilatation was detected in the thoracic aorta.",
+    "n_masks": 0
+  },
+  {
+    "id": "0095",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0096",
+    "text": "mass. in the left lung lower lobe superior segment, there is a mass with spiculated contours measuring 32x24 mm in axial sections, obliterating the lower lobe bronchus, whose borders cannot be clearly distinguished from the adjacent atelectasis lung parenchyma.",
+    "n_masks": 1
+  },
+  {
+    "id": "0097",
+    "text": "no findings. no pathological increase in wall thickness was detected in the thoracic esophagus.",
+    "n_masks": 0
+  },
+  {
+    "id": "0098",
+    "text": "no findings. no dilatation was detected in the thoracic aorta.",
+    "n_masks": 0
+  },
+  {
+    "id": "0099",
+    "text": "covid-19 pneumonia. the ground-glass opacity in the right lung base, which is consistent with covid-19 pneumonia, is observed in the inferior subsegment of the left lung upper lobe apicoposterior segment.",
+    "n_masks": 1
+  },
+  {
+    "id": "0100",
+    "text": "consolidation areas, bronchial wall thickness, atelectasis areas, wall thickness increases, diffuse ground glass densities. when examined in the lung parenchyma window; in both lungs, especially in the right lung upper lobe posterior and lower lobe, left lung lower lobe posterior, upper lobe lingular segment, diffuse ground glass densities, consolidation areas, bronchial wall thickness increases are observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0101",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0102",
+    "text": "infection. in the case, a 10 mm diameter nodule observed in the upper lobe of the right lung was evaluated in favor of an infection. in the previous examination, it was measured as 11 mm and there is an increase in size. it was thought that the findings might be primarily covid-19 pneumonia.",
+    "n_masks": 1
+  },
+  {
+    "id": "0103",
+    "text": "no findings. no pathological increase in wall thickness was detected in the thoracic esophagus.",
+    "n_masks": 0
+  },
+  {
+    "id": "0104",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0105",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0106",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0107",
+    "text": "volume loss. volume loss is observed in the lower lobe of the right lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0108",
+    "text": "covid-19 pneumonia. when examined in the lung parenchyma window; there are findings consistent with the cavitary area in the right lung upper lobe posterior segment, lower lobe superior segment, and left lung upper lobe apicoposterior segment, which are evaluated in favor of covid-19 pneumonia.",
+    "n_masks": 1
+  },
+  {
+    "id": "0109",
+    "text": "consolidation areas, diffuse ground-glass areas. consolidation areas and diffuse ground-glass areas are observed in both lungs, more prominently in the upper lobe of the right lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0110",
+    "text": "ground glass density increases. ground glass density increases were observed in the upper lobe of the right lung and the lower lobe of the left lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0111",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0112",
+    "text": ". covid-19 pneumonia, consolidation, ground glass density, increase in density. in the right lung upper lobe posterior, lower lobe superior and middle lobe medial segment, left lung lower lobe posterobasal segment, upper lobe lingular segment inferior subsegment, there are areas of increase in density consistent with consolidation in which air bronchograms are also observed. when examined in the lung parenchyma window; in the current examination, there are areas of increase in density consistent with consolidation in which air bronchograms are observed in the newly developed right lung upper lobe posterior, lower lobe superior and middle lobe medial segment, and left lung lower lobe posterobasal segment.",
+    "n_masks": 1
+  },
+  {
+    "id": "0113",
+    "text": "calcific atheroma plaques. calcific atheroma plaques are observed in the aorta and coronary arteries.",
+    "n_masks": 1
+  },
+  {
+    "id": "0114",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0115",
+    "text": "covid-19 pneumonia. when examined in the lung parenchyma window; there are findings consistent with cavitary lesions in the right lung upper lobe posterior segment and lower lobe, and left lung upper lobe inferior lingular segment and lower lobe.",
+    "n_masks": 1
+  },
+  {
+    "id": "0116",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0117",
+    "text": "consolidation areas, ground glass areas, air bronchograms. consolidation areas in the lower lobes of both lungs, middle and upper lobes of the right lung, and consolidation areas in the lower lobe of the left lung, in which air bronchograms are observed, are common.",
+    "n_masks": 1
+  },
+  {
+    "id": "0118",
+    "text": "ground glass opacities, consolidation. ground glass opacities and consolidation are observed in the periphery of the right lung upper lobe posterior segment and left lung upper lobe apicoposterior segment.",
+    "n_masks": 1
+  },
+  {
+    "id": "0119",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0120",
+    "text": "covid-19 pneumonia. the ground-glass opacity in the apicoposterior segment of the left lung upper lobe, which was also observed in the previous examination, is consistent with the findings of covid-19 pneumonia.",
+    "n_masks": 1
+  },
+  {
+    "id": "0121",
+    "text": "ground glass areas, consolidation, peribronchial thickening. peribronchial thickening in the lower lobe of the right lung and ground glass areas and consolidation in the peribronchial area are observed in the lower lobe of the right lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0122",
+    "text": "covid-19 pneumonia, consolidation. in the right lung upper lobe posterior segment, there is an area of increase in density consistent with the consolidation in the air bronchograms, and the appearance is suspicious for covid-19 pneumonia.",
+    "n_masks": 1
+  },
+  {
+    "id": "0123",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0124",
+    "text": "ground glass opacities. ground glass opacities are observed in the posterior segment of the right lung upper lobe.",
+    "n_masks": 1
+  },
+  {
+    "id": "0125",
+    "text": "covid-19 pneumonia. when examined in the lung parenchyma window; there are findings consistent with cavitary lesions in the left lung upper lobe inferior lingular segment and lower lobe, and in the right lung upper lobe anterior and lateral segments.",
+    "n_masks": 1
+  },
+  {
+    "id": "0126",
+    "text": "covid-19 pneumonia. the ground-glass opacity in the apicoposterior segment of the left lung upper lobe, which was initially evaluated in favor of a change in the direction of covid-19 pneumonia, is stable.",
+    "n_masks": 1
+  },
+  {
+    "id": "0127",
+    "text": "no findings. no pathological increase in wall thickness was detected in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0128",
+    "text": "covid-19 pneumonia. when examined in the lung parenchyma window; findings consistent with cavitary lesions are observed in the left lung upper lobe inferior lingular segment and right lung upper lobe posterior and left lung lower lobe.",
+    "n_masks": 1
+  },
+  {
+    "id": "0129",
+    "text": "covid-19 pneumonia. the findings are consistent with covid-19 pneumonia. in the evaluation of both lung parenchyma; no active infiltration or mass lesion is detected, and the lung parenchyma has a slightly heterogeneous appearance, with a few millimetric nodules in the upper lobe and superior segment of the right lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0130",
+    "text": "patchy consolidation areas, centriacinar nodules, ground glass densities. in the upper lobe of the right lung, there are patches of consolidation with air bronchograms and centriacinar nodules, some of which have the appearance of budding trees. ground glass densities are observed in the peribronchial area in the lower lobe of the right lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0131",
+    "text": "covid-19 pneumonia. the ground-glass opacity in the apico posterior segment of the left lung upper lobe, which was also observed in the previous ct examination, is consistent with the findings of cavitary soft tissue density in the patient who was known to have splenectomy.",
+    "n_masks": 1
+  },
+  {
+    "id": "0132",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0133",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0134",
+    "text": "covid-19 pneumonia. the ground-glass opacity in the right lung base, which was also observed in the previous examination, is consistent with the findings of the covid-19 pneumonia in the first place section of the lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0135",
+    "text": "ground glass density, consolidation. in the upper lobe of the right lung, there is an area of increase in density consistent with consolidation, in which air bronchograms are also observed, accompanied by an indistinctly limited ground glass density.",
+    "n_masks": 1
+  },
+  {
+    "id": "0136",
+    "text": "covid-19 pneumonia. the appearance is consistent with cavitary lesions in the left upper lobe of the lung, which can also be observed in the previous examination of the patient.",
+    "n_masks": 1
+  },
+  {
+    "id": "0137",
+    "text": "no findings. no pathological increase in wall thickness was detected in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0138",
+    "text": "ground-glass-like density increases, focal consolidation, interlobular septal thickenings. in the upper lobe of the right lung, there are focal consolidation and accompanying interlobular septal thickenings, accompanying ground-glass-like density increases.",
+    "n_masks": 1
+  },
+  {
+    "id": "0139",
+    "text": "no findings. no dilatation was detected in the thoracic aorta.",
+    "n_masks": 0
+  },
+  {
+    "id": "0140",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0141",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0142",
+    "text": "covid-19 pneumonia. the ground-glass opacity in the apicoposterior segment of the left lung upper lobe, which was also observed in the previous examination, is consistent with the findings of covid-19 pneumonia.",
+    "n_masks": 1
+  },
+  {
+    "id": "0143",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0144",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0145",
+    "text": "no findings. no pathological increase in wall thickness was detected in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0146",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0
+  },
+  {
+    "id": "0147",
+    "text": "consolidation areas, cavitation. in addition, consolidation areas with cavitation in the central part are observed in the lower lobe of the left lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0148",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0149",
+    "text": "no findings. no dilatation was detected in the thoracic aorta.",
+    "n_masks": 0
+  },
+  {
+    "id": "0150",
+    "text": "finding, cyst. the finding described in the left lung lower lobe superior segment is a cyst with a diameter of 10 mm.",
+    "n_masks": 1
+  },
+  {
+    "id": "0151",
+    "text": "consolidation areas. consolidation areas are more prominent in the upper lobe and lower lobe of the left lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0152",
+    "text": ". covid-19 pneumonia. when examined in the lung parenchyma window; in the right lung upper lobe posterior, there is a finding consistent with a crazy paving pattern with nodular configuration, which is observed in air bronchograms and ct without contrast, and is also present in the previous examination of the patient.",
+    "n_masks": 1
+  },
+  {
+    "id": "0153",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0
+  },
+  {
+    "id": "0154",
+    "text": "ground glass areas, consolidation, peribronchial thickening. peribronchial thickening in the lower lobe of the right lung and ground glass areas and consolidation in the peripheral areas are observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0155",
+    "text": "crazy paving pattern, consolidation areas, vascular enlargement, covid-19 pneumonia. consolidation areas with crazy paving pattern and vascular enlargement were observed in the right lung upper lobe posterior segment, left lung lower lobe basal and upper lobe lingular segments, and the appearance is compatible with covid-19 pneumonia.",
+    "n_masks": 1
+  },
+  {
+    "id": "0156",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1
+  },
+  {
+    "id": "0157",
+    "text": "no findings. no pathological increase in wall thickness was detected in the thoracic esophagus.",
+    "n_masks": 0
+  },
+  {
+    "id": "0158",
+    "text": "consolidation areas, cavitation. in addition, consolidation areas with cavitation in the central part are observed in the lower lobe of the left lung.",
+    "n_masks": 1
+  },
+  {
+    "id": "0159",
+    "text": "covid-19. covid-19 pneumonia, ground glass density, crazy paving pattern, patchy consolidation areas, covid-19 pneumonia areas. in the right lung upper lobe posterior segment, left lung upper lobe lingular segment, and lower lobe superior segment, peripherally located crazy paving pattern and peripherally located ground glass density in the periphery were observed, and the appearance is compatible with covid-19 pneumonia.",
+    "n_masks": 1
+  },
+  {
+    "id": "0160",
+    "text": "finding in lung ct, focal consolidation in ground glass density. in the right lung lower lobe superior segment, a finding in lung ct, with a size of 12x11 mm with irregular borders, was primarily evaluated in favor of a focal consolidation in ground glass density.",
+    "n_masks": 1
+  }
+]

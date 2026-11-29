@@ -1,0 +1,815 @@
+{
+  "subset": "b",
+  "results": [
+    {
+      "id": "0001",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0002",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0003",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.8315
+    },
+    {
+      "id": "0004",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0005",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0006",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0007",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0008",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.7503
+    },
+    {
+      "id": "0009",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0010",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0011",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.7209
+    },
+    {
+      "id": "0012",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.648
+    },
+    {
+      "id": "0013",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0014",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0015",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0016",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0017",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0018",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0001
+    },
+    {
+      "id": "0019",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0020",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0021",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0022",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0023",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.7487
+    },
+    {
+      "id": "0024",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.6981
+    },
+    {
+      "id": "0025",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0026",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.6224
+    },
+    {
+      "id": "0027",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0028",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0029",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0030",
+      "lesion_type": "brain tumor",
+      "modality": "MRI-brain",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0031",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0032",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0997
+    },
+    {
+      "id": "0033",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0034",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.032
+    },
+    {
+      "id": "0035",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0036",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0037",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0038",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0039",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.3097
+    },
+    {
+      "id": "0040",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0041",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.3663
+    },
+    {
+      "id": "0042",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.087
+    },
+    {
+      "id": "0043",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0044",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0045",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0046",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0047",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0048",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0049",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0050",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0081
+    },
+    {
+      "id": "0051",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0052",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.1769
+    },
+    {
+      "id": "0053",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0054",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0055",
+      "lesion_type": "COVID infection",
+      "modality": "CT-lung",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0056",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.7139
+    },
+    {
+      "id": "0057",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.1779
+    },
+    {
+      "id": "0058",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0059",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.6856
+    },
+    {
+      "id": "0060",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.2323
+    },
+    {
+      "id": "0061",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0798
+    },
+    {
+      "id": "0062",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.7404
+    },
+    {
+      "id": "0063",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0064",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.7302
+    },
+    {
+      "id": "0065",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.2134
+    },
+    {
+      "id": "0066",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.474
+    },
+    {
+      "id": "0067",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.83
+    },
+    {
+      "id": "0068",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0069",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0841
+    },
+    {
+      "id": "0070",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0071",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.369
+    },
+    {
+      "id": "0072",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.2169
+    },
+    {
+      "id": "0073",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.5027
+    },
+    {
+      "id": "0074",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.1853
+    },
+    {
+      "id": "0075",
+      "lesion_type": "gland",
+      "modality": "pathology-colon",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.7415
+    },
+    {
+      "id": "0076",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0077",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.4986
+    },
+    {
+      "id": "0078",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0126
+    },
+    {
+      "id": "0079",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0309
+    },
+    {
+      "id": "0080",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0081",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0082",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0974
+    },
+    {
+      "id": "0083",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0084",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.1744
+    },
+    {
+      "id": "0085",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.2183
+    },
+    {
+      "id": "0086",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.1284
+    },
+    {
+      "id": "0087",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0088",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0089",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0026
+    },
+    {
+      "id": "0090",
+      "lesion_type": "breast lesion",
+      "modality": "mammography",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0014
+    },
+    {
+      "id": "0091",
+      "lesion_type": "skin lesion",
+      "modality": "dermoscopy",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.9259
+    },
+    {
+      "id": "0092",
+      "lesion_type": "skin lesion",
+      "modality": "dermoscopy",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.8162
+    },
+    {
+      "id": "0093",
+      "lesion_type": "skin lesion",
+      "modality": "dermoscopy",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.2123
+    },
+    {
+      "id": "0094",
+      "lesion_type": "skin lesion",
+      "modality": "dermoscopy",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0095",
+      "lesion_type": "skin lesion",
+      "modality": "dermoscopy",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.929
+    },
+    {
+      "id": "0096",
+      "lesion_type": "skin lesion",
+      "modality": "dermoscopy",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.1119
+    },
+    {
+      "id": "0097",
+      "lesion_type": "skin lesion",
+      "modality": "dermoscopy",
+      "has_gt": true,
+      "detected": true,
+      "iou": 0.9025
+    },
+    {
+      "id": "0098",
+      "lesion_type": "skin lesion",
+      "modality": "dermoscopy",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    },
+    {
+      "id": "0099",
+      "lesion_type": "skin lesion",
+      "modality": "dermoscopy",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0402
+    },
+    {
+      "id": "0100",
+      "lesion_type": "skin lesion",
+      "modality": "dermoscopy",
+      "has_gt": true,
+      "detected": false,
+      "iou": 0.0
+    }
+  ],
+  "summary": {
+    "detection_rate": 0.34,
+    "avg_iou_detected": 0.5177,
+    "fp_per_image": 0.0,
+    "precision": 1.0,
+    "f1": 0.5075,
+    "tp": 34,
+    "fn": 66,
+    "fp": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "n_images": 100,
+  "tau": 0.3,
+  "first": {
+    "n_evaluated": 54,
+    "n_containment_correct": 30,
+    "conditional_containment": 0.5555555555555556,
+    "n_e2e_correct": 30,
+    "end_to_end": 0.3,
+    "ratio_mae": 0.42526389472574927,
+    "ratio_medae": 0.0730955146554306
+  },
+  "best_iou": {
+    "n_evaluated": 54,
+    "n_containment_correct": 30,
+    "conditional_containment": 0.5555555555555556,
+    "n_e2e_correct": 30,
+    "end_to_end": 0.3,
+    "ratio_mae": 0.42526389472574927,
+    "ratio_medae": 0.0730955146554306,
+    "note": "oracle-assisted mask selection; upper-bound sensitivity only"
+  }
+}

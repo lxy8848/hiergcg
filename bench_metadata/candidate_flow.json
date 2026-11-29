@@ -1,0 +1,2096 @@
+{
+  "per_dataset": 50,
+  "seed": 789,
+  "covid": {
+    "dataset": "COVID-19_CT",
+    "candidates": 385,
+    "examined": 210,
+    "skip_image_missing": 0,
+    "skip_mask_missing": 0,
+    "skip_lesion_small": 0,
+    "skip_organ_small": 160,
+    "accepted": 50,
+    "selected": [
+      {
+        "file": "radiopaedia_40_86625_0_18_CT_lung.png",
+        "organ_px": 487854,
+        "lesion_px": 15767
+      },
+      {
+        "file": "radiopaedia_27_86410_0_38_CT_lung.png",
+        "organ_px": 297985,
+        "lesion_px": 5962
+      },
+      {
+        "file": "radiopaedia_40_86625_0_69_CT_lung.png",
+        "organ_px": 422697,
+        "lesion_px": 49411
+      },
+      {
+        "file": "radiopaedia_40_86625_0_59_CT_lung.png",
+        "organ_px": 405299,
+        "lesion_px": 67052
+      },
+      {
+        "file": "radiopaedia_40_86625_0_33_CT_lung.png",
+        "organ_px": 457123,
+        "lesion_px": 94342
+      },
+      {
+        "file": "radiopaedia_27_86410_0_15_CT_lung.png",
+        "organ_px": 317805,
+        "lesion_px": 33155
+      },
+      {
+        "file": "radiopaedia_40_86625_0_50_CT_lung.png",
+        "organ_px": 444023,
+        "lesion_px": 85862
+      },
+      {
+        "file": "radiopaedia_27_86410_0_19_CT_lung.png",
+        "organ_px": 297534,
+        "lesion_px": 35157
+      },
+      {
+        "file": "radiopaedia_40_86625_0_65_CT_lung.png",
+        "organ_px": 439384,
+        "lesion_px": 46364
+      },
+      {
+        "file": "radiopaedia_40_86625_0_62_CT_lung.png",
+        "organ_px": 438774,
+        "lesion_px": 59877
+      },
+      {
+        "file": "radiopaedia_27_86410_0_36_CT_lung.png",
+        "organ_px": 273057,
+        "lesion_px": 7877
+      },
+      {
+        "file": "radiopaedia_40_86625_0_72_CT_lung.png",
+        "organ_px": 430762,
+        "lesion_px": 33565
+      },
+      {
+        "file": "radiopaedia_40_86625_0_41_CT_lung.png",
+        "organ_px": 400722,
+        "lesion_px": 84057
+      },
+      {
+        "file": "radiopaedia_40_86625_0_64_CT_lung.png",
+        "organ_px": 443899,
+        "lesion_px": 44160
+      },
+      {
+        "file": "radiopaedia_40_86625_0_53_CT_lung.png",
+        "organ_px": 400286,
+        "lesion_px": 78374
+      },
+      {
+        "file": "radiopaedia_40_86625_0_75_CT_lung.png",
+        "organ_px": 433787,
+        "lesion_px": 22115
+      },
+      {
+        "file": "radiopaedia_40_86625_0_17_CT_lung.png",
+        "organ_px": 478361,
+        "lesion_px": 12930
+      },
+      {
+        "file": "radiopaedia_27_86410_0_11_CT_lung.png",
+        "organ_px": 305149,
+        "lesion_px": 10216
+      },
+      {
+        "file": "radiopaedia_40_86625_0_35_CT_lung.png",
+        "organ_px": 445234,
+        "lesion_px": 96987
+      },
+      {
+        "file": "radiopaedia_27_86410_0_34_CT_lung.png",
+        "organ_px": 298658,
+        "lesion_px": 12901
+      },
+      {
+        "file": "radiopaedia_40_86625_0_71_CT_lung.png",
+        "organ_px": 427798,
+        "lesion_px": 39356
+      },
+      {
+        "file": "radiopaedia_40_86625_0_45_CT_lung.png",
+        "organ_px": 420666,
+        "lesion_px": 88472
+      },
+      {
+        "file": "radiopaedia_40_86625_0_39_CT_lung.png",
+        "organ_px": 384800,
+        "lesion_px": 86547
+      },
+      {
+        "file": "radiopaedia_40_86625_0_77_CT_lung.png",
+        "organ_px": 442267,
+        "lesion_px": 14057
+      },
+      {
+        "file": "radiopaedia_27_86410_0_23_CT_lung.png",
+        "organ_px": 323022,
+        "lesion_px": 32826
+      },
+      {
+        "file": "radiopaedia_40_86625_0_25_CT_lung.png",
+        "organ_px": 441438,
+        "lesion_px": 58970
+      },
+      {
+        "file": "radiopaedia_40_86625_0_63_CT_lung.png",
+        "organ_px": 435006,
+        "lesion_px": 54205
+      },
+      {
+        "file": "radiopaedia_40_86625_0_20_CT_lung.png",
+        "organ_px": 483375,
+        "lesion_px": 22124
+      },
+      {
+        "file": "radiopaedia_27_86410_0_21_CT_lung.png",
+        "organ_px": 300330,
+        "lesion_px": 43293
+      },
+      {
+        "file": "radiopaedia_40_86625_0_57_CT_lung.png",
+        "organ_px": 399932,
+        "lesion_px": 79398
+      },
+      {
+        "file": "radiopaedia_27_86410_0_17_CT_lung.png",
+        "organ_px": 294836,
+        "lesion_px": 29300
+      },
+      {
+        "file": "radiopaedia_40_86625_0_49_CT_lung.png",
+        "organ_px": 452901,
+        "lesion_px": 89583
+      },
+      {
+        "file": "radiopaedia_27_86410_0_37_CT_lung.png",
+        "organ_px": 289304,
+        "lesion_px": 6744
+      },
+      {
+        "file": "radiopaedia_27_86410_0_35_CT_lung.png",
+        "organ_px": 279403,
+        "lesion_px": 7998
+      },
+      {
+        "file": "radiopaedia_27_86410_0_25_CT_lung.png",
+        "organ_px": 283681,
+        "lesion_px": 30637
+      },
+      {
+        "file": "radiopaedia_27_86410_0_18_CT_lung.png",
+        "organ_px": 275462,
+        "lesion_px": 39853
+      },
+      {
+        "file": "radiopaedia_40_86625_0_54_CT_lung.png",
+        "organ_px": 398945,
+        "lesion_px": 79246
+      },
+      {
+        "file": "radiopaedia_40_86625_0_31_CT_lung.png",
+        "organ_px": 459404,
+        "lesion_px": 100492
+      },
+      {
+        "file": "radiopaedia_40_86625_0_21_CT_lung.png",
+        "organ_px": 483244,
+        "lesion_px": 28703
+      },
+      {
+        "file": "radiopaedia_40_86625_0_30_CT_lung.png",
+        "organ_px": 435675,
+        "lesion_px": 99779
+      },
+      {
+        "file": "radiopaedia_27_86410_0_31_CT_lung.png",
+        "organ_px": 285483,
+        "lesion_px": 25394
+      },
+      {
+        "file": "radiopaedia_27_86410_0_33_CT_lung.png",
+        "organ_px": 285753,
+        "lesion_px": 20621
+      },
+      {
+        "file": "radiopaedia_40_86625_0_56_CT_lung.png",
+        "organ_px": 398786,
+        "lesion_px": 81825
+      },
+      {
+        "file": "radiopaedia_40_86625_0_48_CT_lung.png",
+        "organ_px": 441260,
+        "lesion_px": 91431
+      },
+      {
+        "file": "radiopaedia_40_86625_0_19_CT_lung.png",
+        "organ_px": 483064,
+        "lesion_px": 20309
+      },
+      {
+        "file": "radiopaedia_40_86625_0_23_CT_lung.png",
+        "organ_px": 481808,
+        "lesion_px": 37757
+      },
+      {
+        "file": "radiopaedia_40_86625_0_47_CT_lung.png",
+        "organ_px": 445939,
+        "lesion_px": 86407
+      },
+      {
+        "file": "radiopaedia_40_86625_0_68_CT_lung.png",
+        "organ_px": 420468,
+        "lesion_px": 50932
+      },
+      {
+        "file": "radiopaedia_27_86410_0_20_CT_lung.png",
+        "organ_px": 328852,
+        "lesion_px": 45476
+      },
+      {
+        "file": "radiopaedia_40_86625_0_66_CT_lung.png",
+        "organ_px": 425257,
+        "lesion_px": 43124
+      }
+    ],
+    "examined_stats": [
+      {
+        "file": "coronacases_005_102_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8620,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_61_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 31856,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_18_CT_lung.png",
+        "organ_px": 487854,
+        "lesion_px": 15767,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_118_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 56272,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_109_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 11664,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_98_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 64992,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_132_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 36660,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_27_86410_0_38_CT_lung.png",
+        "organ_px": 297985,
+        "lesion_px": 5962,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_155_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 17112,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_62_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 34748,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_69_CT_lung.png",
+        "organ_px": 422697,
+        "lesion_px": 49411,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_005_145_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 6072,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_59_CT_lung.png",
+        "organ_px": 405299,
+        "lesion_px": 67052,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_007_141_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 12632,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_124_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 50020,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_150_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 7376,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_123_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 10372,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_97_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 70448,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_64_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 42516,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_33_CT_lung.png",
+        "organ_px": 457123,
+        "lesion_px": 94342,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_005_125_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8660,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_83_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 73412,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_65_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 46628,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_134_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 5920,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_72_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 5268,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_86_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 62032,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_122_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8996,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_66_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 49212,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_77_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 7424,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_131_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 12620,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_113_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8080,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_63_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 38684,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_105_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 10528,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_153_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 4884,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_113_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 9196,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_93_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8280,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_100_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8708,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_99_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 7748,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_66_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 3112,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_101_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 64104,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_70_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 3916,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_138_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 27264,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_27_86410_0_15_CT_lung.png",
+        "organ_px": 317805,
+        "lesion_px": 33155,
+        "accepted": true
+      },
+      {
+        "file": "radiopaedia_40_86625_0_50_CT_lung.png",
+        "organ_px": 444023,
+        "lesion_px": 85862,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_81_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 88152,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_73_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 63080,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_126_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 46796,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_27_86410_0_19_CT_lung.png",
+        "organ_px": 297534,
+        "lesion_px": 35157,
+        "accepted": true
+      },
+      {
+        "file": "radiopaedia_40_86625_0_65_CT_lung.png",
+        "organ_px": 439384,
+        "lesion_px": 46364,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_108_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 57132,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_62_CT_lung.png",
+        "organ_px": 438774,
+        "lesion_px": 59877,
+        "accepted": true
+      },
+      {
+        "file": "radiopaedia_27_86410_0_36_CT_lung.png",
+        "organ_px": 273057,
+        "lesion_px": 7877,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_92_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 61112,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_119_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8864,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_85_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8192,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_68_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 4088,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_85_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 1592,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_107_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 10492,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_94_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 9784,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_107_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 56640,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_72_CT_lung.png",
+        "organ_px": 430762,
+        "lesion_px": 33565,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_005_64_CT_lung.png",
+        "organ_px": 112,
+        "lesion_px": 2972,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_41_CT_lung.png",
+        "organ_px": 400722,
+        "lesion_px": 84057,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_007_105_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 10140,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_60_CT_lung.png",
+        "organ_px": 134,
+        "lesion_px": 1576,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_121_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 9116,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_151_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 7776,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_152_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 17024,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_84_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 7452,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_88_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 57472,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_64_CT_lung.png",
+        "organ_px": 443899,
+        "lesion_px": 44160,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_149_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 22668,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_53_CT_lung.png",
+        "organ_px": 400286,
+        "lesion_px": 78374,
+        "accepted": true
+      },
+      {
+        "file": "radiopaedia_40_86625_0_75_CT_lung.png",
+        "organ_px": 433787,
+        "lesion_px": 22115,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_007_127_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 12324,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_127_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 6872,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_144_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 6212,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_17_CT_lung.png",
+        "organ_px": 478361,
+        "lesion_px": 12930,
+        "accepted": true
+      },
+      {
+        "file": "radiopaedia_27_86410_0_11_CT_lung.png",
+        "organ_px": 305149,
+        "lesion_px": 10216,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_005_83_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 7944,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_136_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 5508,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_110_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 60268,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_35_CT_lung.png",
+        "organ_px": 445234,
+        "lesion_px": 96987,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_127_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 42768,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_146_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 5948,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_137_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 12596,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_98_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8980,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_106_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 9600,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_61_CT_lung.png",
+        "organ_px": 126,
+        "lesion_px": 2184,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_156_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 5376,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_82_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 1544,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_84_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 1392,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_27_86410_0_34_CT_lung.png",
+        "organ_px": 298658,
+        "lesion_px": 12901,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_007_143_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 11368,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_99_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 67528,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_71_CT_lung.png",
+        "organ_px": 427798,
+        "lesion_px": 39356,
+        "accepted": true
+      },
+      {
+        "file": "radiopaedia_40_86625_0_45_CT_lung.png",
+        "organ_px": 420666,
+        "lesion_px": 88472,
+        "accepted": true
+      },
+      {
+        "file": "radiopaedia_40_86625_0_39_CT_lung.png",
+        "organ_px": 384800,
+        "lesion_px": 86547,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_005_150_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 5292,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_138_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 6092,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_104_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 57312,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_95_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 10108,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_76_CT_lung.png",
+        "organ_px": 207,
+        "lesion_px": 6988,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_165_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 1292,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_77_CT_lung.png",
+        "organ_px": 442267,
+        "lesion_px": 14057,
+        "accepted": true
+      },
+      {
+        "file": "radiopaedia_27_86410_0_23_CT_lung.png",
+        "organ_px": 323022,
+        "lesion_px": 32826,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_157_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 10028,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_124_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8692,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_158_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 3656,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_135_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 5708,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_25_CT_lung.png",
+        "organ_px": 441438,
+        "lesion_px": 58970,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_007_96_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 9632,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_63_CT_lung.png",
+        "organ_px": 435006,
+        "lesion_px": 54205,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_130_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 38120,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_159_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 2388,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_112_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 59696,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_115_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 9288,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_80_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 82112,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_20_CT_lung.png",
+        "organ_px": 483375,
+        "lesion_px": 22124,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_67_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 53744,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_27_86410_0_21_CT_lung.png",
+        "organ_px": 300330,
+        "lesion_px": 43293,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_89_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 60716,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_57_CT_lung.png",
+        "organ_px": 399932,
+        "lesion_px": 79398,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_145_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 24536,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_27_86410_0_17_CT_lung.png",
+        "organ_px": 294836,
+        "lesion_px": 29300,
+        "accepted": true
+      },
+      {
+        "file": "radiopaedia_40_86625_0_49_CT_lung.png",
+        "organ_px": 452901,
+        "lesion_px": 89583,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_007_92_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 9684,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_79_CT_lung.png",
+        "organ_px": 135,
+        "lesion_px": 7556,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_138_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 12956,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_143_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 24300,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_27_86410_0_37_CT_lung.png",
+        "organ_px": 289304,
+        "lesion_px": 6744,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_007_126_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 10808,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_128_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 6512,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_75_CT_lung.png",
+        "organ_px": 183,
+        "lesion_px": 7024,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_150_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 21160,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_27_86410_0_35_CT_lung.png",
+        "organ_px": 279403,
+        "lesion_px": 7998,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_70_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 62128,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_131_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 4984,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_164_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 1536,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_91_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 6772,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_27_86410_0_25_CT_lung.png",
+        "organ_px": 283681,
+        "lesion_px": 30637,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_52_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 10832,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_123_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 49372,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_105_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 55024,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_142_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 25600,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_27_86410_0_18_CT_lung.png",
+        "organ_px": 275462,
+        "lesion_px": 39853,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_007_111_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8612,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_54_CT_lung.png",
+        "organ_px": 398945,
+        "lesion_px": 79246,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_005_97_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8828,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_132_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 5316,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_155_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 6120,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_31_CT_lung.png",
+        "organ_px": 459404,
+        "lesion_px": 100492,
+        "accepted": true
+      },
+      {
+        "file": "radiopaedia_40_86625_0_21_CT_lung.png",
+        "organ_px": 483244,
+        "lesion_px": 28703,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_007_142_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 11400,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_82_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 80484,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_30_CT_lung.png",
+        "organ_px": 435675,
+        "lesion_px": 99779,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_95_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 67256,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_96_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 64528,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_86_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 7784,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_131_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 36552,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_148_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 6548,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_60_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 28324,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_153_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 7956,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_152_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 9604,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_115_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 53380,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_120_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 56116,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_72_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 60940,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_27_86410_0_31_CT_lung.png",
+        "organ_px": 285483,
+        "lesion_px": 25394,
+        "accepted": true
+      },
+      {
+        "file": "radiopaedia_27_86410_0_33_CT_lung.png",
+        "organ_px": 285753,
+        "lesion_px": 20621,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_154_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 17248,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_104_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 10056,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_56_CT_lung.png",
+        "organ_px": 398786,
+        "lesion_px": 81825,
+        "accepted": true
+      },
+      {
+        "file": "radiopaedia_40_86625_0_48_CT_lung.png",
+        "organ_px": 441260,
+        "lesion_px": 91431,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_111_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 60420,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_144_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 10372,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_92_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8340,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_132_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 11984,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_19_CT_lung.png",
+        "organ_px": 483064,
+        "lesion_px": 20309,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_007_112_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 9352,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_140_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 12012,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_68_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 54260,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_128_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 13752,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_104_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 10068,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_23_CT_lung.png",
+        "organ_px": 481808,
+        "lesion_px": 37757,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_147_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 24000,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_62_CT_lung.png",
+        "organ_px": 102,
+        "lesion_px": 1876,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_110_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 9284,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_118_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 11912,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_163_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 1556,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_69_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 59748,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_133_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 11880,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_007_135_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 11368,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_81_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 7592,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_137_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 27140,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_153_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 18764,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_94_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8656,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_125_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 47380,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_47_CT_lung.png",
+        "organ_px": 445939,
+        "lesion_px": 86407,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_003_136_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 28132,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_63_CT_lung.png",
+        "organ_px": 124,
+        "lesion_px": 2000,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_68_CT_lung.png",
+        "organ_px": 420468,
+        "lesion_px": 50932,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_005_149_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 6204,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_82_CT_lung.png",
+        "organ_px": 87,
+        "lesion_px": 7976,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_90_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 8524,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_27_86410_0_20_CT_lung.png",
+        "organ_px": 328852,
+        "lesion_px": 45476,
+        "accepted": true
+      },
+      {
+        "file": "coronacases_007_136_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 11204,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_69_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 3644,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_003_133_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 32272,
+        "accepted": false
+      },
+      {
+        "file": "coronacases_005_87_CT_lung.png",
+        "organ_px": 0,
+        "lesion_px": 7924,
+        "accepted": false
+      },
+      {
+        "file": "radiopaedia_40_86625_0_66_CT_lung.png",
+        "organ_px": 425257,
+        "lesion_px": 43124,
+        "accepted": true
+      }
+    ]
+  },
+  "lgg": {
+    "dataset": "LGG",
+    "candidates": 257,
+    "examined": 50,
+    "skip_image_missing": 0,
+    "skip_mask_missing": 0,
+    "skip_lesion_small": 0,
+    "skip_organ_small": 0,
+    "accepted": 50,
+    "selected": [
+      {
+        "file": "TCGA_HT_7877_19980917_2_MRI-FLAIR_brain.png",
+        "organ_px": 602868,
+        "lesion_px": 22224
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_5_MRI-FLAIR_brain.png",
+        "organ_px": 531813,
+        "lesion_px": 10688
+      },
+      {
+        "file": "TCGA_HT_8563_19981209_0_MRI-FLAIR_brain.png",
+        "organ_px": 564860,
+        "lesion_px": 37968
+      },
+      {
+        "file": "TCGA_HT_7884_19980913_5_MRI-FLAIR_brain.png",
+        "organ_px": 688184,
+        "lesion_px": 21120
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_32_MRI-FLAIR_brain.png",
+        "organ_px": 399068,
+        "lesion_px": 18800
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_8_MRI-FLAIR_brain.png",
+        "organ_px": 522874,
+        "lesion_px": 15872
+      },
+      {
+        "file": "TCGA_HT_8113_19930809_4_MRI-FLAIR_brain.png",
+        "organ_px": 720952,
+        "lesion_px": 34608
+      },
+      {
+        "file": "TCGA_HT_A61B_19991127_19_MRI-FLAIR_brain.png",
+        "organ_px": 769290,
+        "lesion_px": 22144
+      },
+      {
+        "file": "TCGA_HT_7882_19970125_14_MRI-FLAIR_brain.png",
+        "organ_px": 691707,
+        "lesion_px": 36432
+      },
+      {
+        "file": "TCGA_HT_8105_19980826_8_MRI-FLAIR_brain.png",
+        "organ_px": 700196,
+        "lesion_px": 104672
+      },
+      {
+        "file": "TCGA_HT_7884_19980913_4_MRI-FLAIR_brain.png",
+        "organ_px": 700667,
+        "lesion_px": 16800
+      },
+      {
+        "file": "TCGA_HT_8113_19930809_2_MRI-FLAIR_brain.png",
+        "organ_px": 533859,
+        "lesion_px": 29632
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_34_MRI-FLAIR_brain.png",
+        "organ_px": 393528,
+        "lesion_px": 7456
+      },
+      {
+        "file": "TCGA_HT_7877_19980917_1_MRI-FLAIR_brain.png",
+        "organ_px": 639182,
+        "lesion_px": 11808
+      },
+      {
+        "file": "TCGA_HT_A61B_19991127_21_MRI-FLAIR_brain.png",
+        "organ_px": 783654,
+        "lesion_px": 18816
+      },
+      {
+        "file": "TCGA_HT_8114_19981030_3_MRI-FLAIR_brain.png",
+        "organ_px": 635986,
+        "lesion_px": 60912
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_15_MRI-FLAIR_brain.png",
+        "organ_px": 448285,
+        "lesion_px": 38816
+      },
+      {
+        "file": "TCGA_HT_7882_19970125_3_MRI-FLAIR_brain.png",
+        "organ_px": 697147,
+        "lesion_px": 48576
+      },
+      {
+        "file": "TCGA_HT_7884_19980913_0_MRI-FLAIR_brain.png",
+        "organ_px": 657458,
+        "lesion_px": 21280
+      },
+      {
+        "file": "TCGA_HT_8107_19980708_6_MRI-FLAIR_brain.png",
+        "organ_px": 644635,
+        "lesion_px": 11904
+      },
+      {
+        "file": "TCGA_HT_A61B_19991127_3_MRI-FLAIR_brain.png",
+        "organ_px": 620825,
+        "lesion_px": 4592
+      },
+      {
+        "file": "TCGA_HT_A61B_19991127_5_MRI-FLAIR_brain.png",
+        "organ_px": 695751,
+        "lesion_px": 7744
+      },
+      {
+        "file": "TCGA_HT_7881_19981015_16_MRI-FLAIR_brain.png",
+        "organ_px": 679051,
+        "lesion_px": 2304
+      },
+      {
+        "file": "TCGA_HT_8563_19981209_1_MRI-FLAIR_brain.png",
+        "organ_px": 563059,
+        "lesion_px": 63392
+      },
+      {
+        "file": "TCGA_HT_8105_19980826_3_MRI-FLAIR_brain.png",
+        "organ_px": 698362,
+        "lesion_px": 59984
+      },
+      {
+        "file": "TCGA_HT_8107_19980708_5_MRI-FLAIR_brain.png",
+        "organ_px": 671248,
+        "lesion_px": 4496
+      },
+      {
+        "file": "TCGA_HT_7882_19970125_10_MRI-FLAIR_brain.png",
+        "organ_px": 717398,
+        "lesion_px": 106352
+      },
+      {
+        "file": "TCGA_HT_7860_19960513_2_MRI-FLAIR_brain.png",
+        "organ_px": 604623,
+        "lesion_px": 18416
+      },
+      {
+        "file": "TCGA_HT_8107_19980708_3_MRI-FLAIR_brain.png",
+        "organ_px": 632846,
+        "lesion_px": 22992
+      },
+      {
+        "file": "TCGA_HT_8107_19980708_0_MRI-FLAIR_brain.png",
+        "organ_px": 664592,
+        "lesion_px": 22768
+      },
+      {
+        "file": "TCGA_HT_8105_19980826_6_MRI-FLAIR_brain.png",
+        "organ_px": 718528,
+        "lesion_px": 98544
+      },
+      {
+        "file": "TCGA_HT_8563_19981209_6_MRI-FLAIR_brain.png",
+        "organ_px": 510024,
+        "lesion_px": 9616
+      },
+      {
+        "file": "TCGA_HT_8114_19981030_4_MRI-FLAIR_brain.png",
+        "organ_px": 598434,
+        "lesion_px": 68368
+      },
+      {
+        "file": "TCGA_HT_8113_19930809_7_MRI-FLAIR_brain.png",
+        "organ_px": 647154,
+        "lesion_px": 13008
+      },
+      {
+        "file": "TCGA_HT_8111_19980330_5_MRI-FLAIR_brain.png",
+        "organ_px": 641105,
+        "lesion_px": 15136
+      },
+      {
+        "file": "TCGA_HT_8105_19980826_9_MRI-FLAIR_brain.png",
+        "organ_px": 599729,
+        "lesion_px": 98080
+      },
+      {
+        "file": "TCGA_HT_8113_19930809_6_MRI-FLAIR_brain.png",
+        "organ_px": 663561,
+        "lesion_px": 26848
+      },
+      {
+        "file": "TCGA_HT_7881_19981015_3_MRI-FLAIR_brain.png",
+        "organ_px": 742122,
+        "lesion_px": 10160
+      },
+      {
+        "file": "TCGA_HT_8114_19981030_9_MRI-FLAIR_brain.png",
+        "organ_px": 593512,
+        "lesion_px": 33200
+      },
+      {
+        "file": "TCGA_HT_8111_19980330_1_MRI-FLAIR_brain.png",
+        "organ_px": 695196,
+        "lesion_px": 25232
+      },
+      {
+        "file": "TCGA_HT_8563_19981209_5_MRI-FLAIR_brain.png",
+        "organ_px": 524450,
+        "lesion_px": 25968
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_13_MRI-FLAIR_brain.png",
+        "organ_px": 487578,
+        "lesion_px": 41152
+      },
+      {
+        "file": "TCGA_HT_A5RC_19990831_5_MRI-FLAIR_brain.png",
+        "organ_px": 532783,
+        "lesion_px": 36848
+      },
+      {
+        "file": "TCGA_HT_7884_19980913_6_MRI-FLAIR_brain.png",
+        "organ_px": 674662,
+        "lesion_px": 22832
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_21_MRI-FLAIR_brain.png",
+        "organ_px": 433429,
+        "lesion_px": 38304
+      },
+      {
+        "file": "TCGA_HT_7884_19980913_2_MRI-FLAIR_brain.png",
+        "organ_px": 627734,
+        "lesion_px": 3840
+      },
+      {
+        "file": "TCGA_HT_8107_19980708_1_MRI-FLAIR_brain.png",
+        "organ_px": 679327,
+        "lesion_px": 25152
+      },
+      {
+        "file": "TCGA_HT_7881_19981015_10_MRI-FLAIR_brain.png",
+        "organ_px": 699528,
+        "lesion_px": 12304
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_28_MRI-FLAIR_brain.png",
+        "organ_px": 436850,
+        "lesion_px": 28896
+      },
+      {
+        "file": "TCGA_HT_7694_19950404_0_MRI-FLAIR_brain.png",
+        "organ_px": 708432,
+        "lesion_px": 69872
+      }
+    ],
+    "examined_stats": [
+      {
+        "file": "TCGA_HT_7877_19980917_2_MRI-FLAIR_brain.png",
+        "organ_px": 602868,
+        "lesion_px": 22224,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_5_MRI-FLAIR_brain.png",
+        "organ_px": 531813,
+        "lesion_px": 10688,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8563_19981209_0_MRI-FLAIR_brain.png",
+        "organ_px": 564860,
+        "lesion_px": 37968,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7884_19980913_5_MRI-FLAIR_brain.png",
+        "organ_px": 688184,
+        "lesion_px": 21120,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_32_MRI-FLAIR_brain.png",
+        "organ_px": 399068,
+        "lesion_px": 18800,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_8_MRI-FLAIR_brain.png",
+        "organ_px": 522874,
+        "lesion_px": 15872,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8113_19930809_4_MRI-FLAIR_brain.png",
+        "organ_px": 720952,
+        "lesion_px": 34608,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A61B_19991127_19_MRI-FLAIR_brain.png",
+        "organ_px": 769290,
+        "lesion_px": 22144,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7882_19970125_14_MRI-FLAIR_brain.png",
+        "organ_px": 691707,
+        "lesion_px": 36432,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8105_19980826_8_MRI-FLAIR_brain.png",
+        "organ_px": 700196,
+        "lesion_px": 104672,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7884_19980913_4_MRI-FLAIR_brain.png",
+        "organ_px": 700667,
+        "lesion_px": 16800,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8113_19930809_2_MRI-FLAIR_brain.png",
+        "organ_px": 533859,
+        "lesion_px": 29632,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_34_MRI-FLAIR_brain.png",
+        "organ_px": 393528,
+        "lesion_px": 7456,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7877_19980917_1_MRI-FLAIR_brain.png",
+        "organ_px": 639182,
+        "lesion_px": 11808,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A61B_19991127_21_MRI-FLAIR_brain.png",
+        "organ_px": 783654,
+        "lesion_px": 18816,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8114_19981030_3_MRI-FLAIR_brain.png",
+        "organ_px": 635986,
+        "lesion_px": 60912,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_15_MRI-FLAIR_brain.png",
+        "organ_px": 448285,
+        "lesion_px": 38816,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7882_19970125_3_MRI-FLAIR_brain.png",
+        "organ_px": 697147,
+        "lesion_px": 48576,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7884_19980913_0_MRI-FLAIR_brain.png",
+        "organ_px": 657458,
+        "lesion_px": 21280,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8107_19980708_6_MRI-FLAIR_brain.png",
+        "organ_px": 644635,
+        "lesion_px": 11904,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A61B_19991127_3_MRI-FLAIR_brain.png",
+        "organ_px": 620825,
+        "lesion_px": 4592,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A61B_19991127_5_MRI-FLAIR_brain.png",
+        "organ_px": 695751,
+        "lesion_px": 7744,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7881_19981015_16_MRI-FLAIR_brain.png",
+        "organ_px": 679051,
+        "lesion_px": 2304,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8563_19981209_1_MRI-FLAIR_brain.png",
+        "organ_px": 563059,
+        "lesion_px": 63392,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8105_19980826_3_MRI-FLAIR_brain.png",
+        "organ_px": 698362,
+        "lesion_px": 59984,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8107_19980708_5_MRI-FLAIR_brain.png",
+        "organ_px": 671248,
+        "lesion_px": 4496,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7882_19970125_10_MRI-FLAIR_brain.png",
+        "organ_px": 717398,
+        "lesion_px": 106352,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7860_19960513_2_MRI-FLAIR_brain.png",
+        "organ_px": 604623,
+        "lesion_px": 18416,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8107_19980708_3_MRI-FLAIR_brain.png",
+        "organ_px": 632846,
+        "lesion_px": 22992,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8107_19980708_0_MRI-FLAIR_brain.png",
+        "organ_px": 664592,
+        "lesion_px": 22768,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8105_19980826_6_MRI-FLAIR_brain.png",
+        "organ_px": 718528,
+        "lesion_px": 98544,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8563_19981209_6_MRI-FLAIR_brain.png",
+        "organ_px": 510024,
+        "lesion_px": 9616,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8114_19981030_4_MRI-FLAIR_brain.png",
+        "organ_px": 598434,
+        "lesion_px": 68368,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8113_19930809_7_MRI-FLAIR_brain.png",
+        "organ_px": 647154,
+        "lesion_px": 13008,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8111_19980330_5_MRI-FLAIR_brain.png",
+        "organ_px": 641105,
+        "lesion_px": 15136,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8105_19980826_9_MRI-FLAIR_brain.png",
+        "organ_px": 599729,
+        "lesion_px": 98080,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8113_19930809_6_MRI-FLAIR_brain.png",
+        "organ_px": 663561,
+        "lesion_px": 26848,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7881_19981015_3_MRI-FLAIR_brain.png",
+        "organ_px": 742122,
+        "lesion_px": 10160,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8114_19981030_9_MRI-FLAIR_brain.png",
+        "organ_px": 593512,
+        "lesion_px": 33200,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8111_19980330_1_MRI-FLAIR_brain.png",
+        "organ_px": 695196,
+        "lesion_px": 25232,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8563_19981209_5_MRI-FLAIR_brain.png",
+        "organ_px": 524450,
+        "lesion_px": 25968,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_13_MRI-FLAIR_brain.png",
+        "organ_px": 487578,
+        "lesion_px": 41152,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A5RC_19990831_5_MRI-FLAIR_brain.png",
+        "organ_px": 532783,
+        "lesion_px": 36848,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7884_19980913_6_MRI-FLAIR_brain.png",
+        "organ_px": 674662,
+        "lesion_px": 22832,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_21_MRI-FLAIR_brain.png",
+        "organ_px": 433429,
+        "lesion_px": 38304,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7884_19980913_2_MRI-FLAIR_brain.png",
+        "organ_px": 627734,
+        "lesion_px": 3840,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_8107_19980708_1_MRI-FLAIR_brain.png",
+        "organ_px": 679327,
+        "lesion_px": 25152,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7881_19981015_10_MRI-FLAIR_brain.png",
+        "organ_px": 699528,
+        "lesion_px": 12304,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_A61A_20000127_28_MRI-FLAIR_brain.png",
+        "organ_px": 436850,
+        "lesion_px": 28896,
+        "accepted": true
+      },
+      {
+        "file": "TCGA_HT_7694_19950404_0_MRI-FLAIR_brain.png",
+        "organ_px": 708432,
+        "lesion_px": 69872,
+        "accepted": true
+      }
+    ]
+  },
+  "validation": {
+    "match": 100,
+    "mismatch": 0
+  }
+}

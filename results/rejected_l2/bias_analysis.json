@@ -1,0 +1,72 @@
+{
+  "retained_n": 50,
+  "rejected_n": 160,
+  "retained": {
+    "n": 50,
+    "mask_gen_rate": 42.0,
+    "lesion_px_median": 43208.5,
+    "lesion_px_q1": 22941.5,
+    "lesion_px_q3": 79360.0
+  },
+  "rejected": {
+    "n": 160,
+    "mask_gen_rate": 63.7,
+    "lesion_px_median": 10256.0,
+    "lesion_px_q1": 7445.0,
+    "lesion_px_q3": 37025.0
+  },
+  "tau_0.1": {
+    "retained": {
+      "tp": 12,
+      "fp": 9,
+      "fn": 38,
+      "precision": 0.5714285714285714,
+      "recall": 0.24,
+      "f1": 0.33802816901408445
+    },
+    "rejected": {
+      "tp": 21,
+      "fp": 82,
+      "fn": 139,
+      "precision": 0.20388349514563106,
+      "recall": 0.13125,
+      "f1": 0.1596958174904943
+    }
+  },
+  "tau_0.3": {
+    "retained": {
+      "tp": 1,
+      "fp": 20,
+      "fn": 49,
+      "precision": 0.047619047619047616,
+      "recall": 0.02,
+      "f1": 0.028169014084507043
+    },
+    "rejected": {
+      "tp": 9,
+      "fp": 94,
+      "fn": 151,
+      "precision": 0.08737864077669903,
+      "recall": 0.05625,
+      "f1": 0.06844106463878327
+    }
+  },
+  "tau_0.5": {
+    "retained": {
+      "tp": 0,
+      "fp": 21,
+      "fn": 50,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "rejected": {
+      "tp": 2,
+      "fp": 101,
+      "fn": 158,
+      "precision": 0.019417475728155338,
+      "recall": 0.0125,
+      "f1": 0.01520912547528517
+    }
+  }
+}

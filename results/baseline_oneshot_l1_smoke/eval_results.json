@@ -1,0 +1,153 @@
+{
+  "results": [
+    {
+      "name": "inferior vena cava",
+      "dice": 0.6351,
+      "iou": 0.4653,
+      "hd95": 55.04,
+      "found": true,
+      "id": "0001"
+    },
+    {
+      "name": "liver",
+      "dice": 0.0,
+      "iou": 0.0,
+      "hd95": Infinity,
+      "found": false,
+      "id": "0001"
+    },
+    {
+      "name": "right kidney",
+      "dice": 0.0,
+      "iou": 0.0,
+      "hd95": Infinity,
+      "found": false,
+      "id": "0001"
+    },
+    {
+      "name": "aorta",
+      "dice": 0.0,
+      "iou": 0.0,
+      "hd95": Infinity,
+      "found": false,
+      "id": "0001"
+    },
+    {
+      "name": "inferior vena cava",
+      "dice": 0.8828,
+      "iou": 0.7902,
+      "hd95": 5.74,
+      "found": true,
+      "id": "0002"
+    },
+    {
+      "name": "liver",
+      "dice": 0.0,
+      "iou": 0.0,
+      "hd95": Infinity,
+      "found": false,
+      "id": "0002"
+    },
+    {
+      "name": "right kidney",
+      "dice": 0.0,
+      "iou": 0.0,
+      "hd95": Infinity,
+      "found": false,
+      "id": "0002"
+    },
+    {
+      "name": "aorta",
+      "dice": 0.0,
+      "iou": 0.0,
+      "hd95": Infinity,
+      "found": false,
+      "id": "0002"
+    },
+    {
+      "name": "inferior vena cava",
+      "dice": 0.0,
+      "iou": 0.0,
+      "hd95": Infinity,
+      "found": false,
+      "id": "0003"
+    },
+    {
+      "name": "liver",
+      "dice": 0.0,
+      "iou": 0.0,
+      "hd95": Infinity,
+      "found": false,
+      "id": "0003"
+    },
+    {
+      "name": "veins",
+      "dice": 0.2113,
+      "iou": 0.1181,
+      "hd95": 115.35,
+      "found": true,
+      "id": "0003"
+    },
+    {
+      "name": "aorta",
+      "dice": 0.0,
+      "iou": 0.0,
+      "hd95": Infinity,
+      "found": false,
+      "id": "0003"
+    },
+    {
+      "name": "stomach",
+      "dice": 0.1187,
+      "iou": 0.0631,
+      "hd95": 128.24,
+      "found": true,
+      "id": "0003"
+    },
+    {
+      "name": "right kidney",
+      "dice": 0.0,
+      "iou": 0.0,
+      "hd95": Infinity,
+      "found": false,
+      "id": "0003"
+    },
+    {
+      "name": "gallbladder",
+      "dice": 0.0,
+      "iou": 0.0,
+      "hd95": Infinity,
+      "found": false,
+      "id": "0003"
+    },
+    {
+      "name": "pancreas",
+      "dice": 0.1733,
+      "iou": 0.0949,
+      "hd95": 90.51,
+      "found": true,
+      "id": "0003"
+    },
+    {
+      "name": "left kidney",
+      "dice": 0.0,
+      "iou": 0.0,
+      "hd95": Infinity,
+      "found": false,
+      "id": "0003"
+    }
+  ],
+  "summary": {
+    "experiment": "UniBiomed one-shot (single-call) multi-organ segmentation",
+    "n_organs_all": 17,
+    "n_organs_323": 14,
+    "dice_all": 0.1189,
+    "iou_all": 0.0901,
+    "hd95_all": 78.98,
+    "dice_323": 0.1444,
+    "iou_323": 0.1094,
+    "hd95_323": 78.98,
+    "found_rate": 0.2941,
+    "queries": 3
+  }
+}

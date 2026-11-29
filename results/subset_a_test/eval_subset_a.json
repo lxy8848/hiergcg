@@ -1,0 +1,248 @@
+{
+  "subset": "a",
+  "results": [
+    {
+      "id": "0001",
+      "source": "BTCV",
+      "modality": "CT-abdomen",
+      "organs": [
+        {
+          "organ": "inferior vena cava",
+          "dice": 0.8063,
+          "iou": 0.6755,
+          "hd95": 42.13,
+          "found": true
+        },
+        {
+          "organ": "liver",
+          "dice": 0.9522,
+          "iou": 0.9087,
+          "hd95": 6.4,
+          "found": true
+        },
+        {
+          "organ": "right kidney",
+          "dice": 0.9345,
+          "iou": 0.8771,
+          "hd95": 4.0,
+          "found": true
+        },
+        {
+          "organ": "aorta",
+          "dice": 0.8958,
+          "iou": 0.8112,
+          "hd95": 28.54,
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "0002",
+      "source": "BTCV",
+      "modality": "CT-abdomen",
+      "organs": [
+        {
+          "organ": "inferior vena cava",
+          "dice": 0.8934,
+          "iou": 0.8073,
+          "hd95": 5.39,
+          "found": true
+        },
+        {
+          "organ": "liver",
+          "dice": 0.952,
+          "iou": 0.9085,
+          "hd95": 7.07,
+          "found": true
+        },
+        {
+          "organ": "right kidney",
+          "dice": 0.8757,
+          "iou": 0.7788,
+          "hd95": 5.0,
+          "found": true
+        },
+        {
+          "organ": "aorta",
+          "dice": 0.5737,
+          "iou": 0.4023,
+          "hd95": 82.8,
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "0003",
+      "source": "BTCV",
+      "modality": "CT-abdomen",
+      "organs": [
+        {
+          "organ": "inferior vena cava",
+          "dice": 0.016,
+          "iou": 0.0081,
+          "hd95": 106.99,
+          "found": true
+        },
+        {
+          "organ": "liver",
+          "dice": 0.6494,
+          "iou": 0.4809,
+          "hd95": 130.38,
+          "found": true
+        },
+        {
+          "organ": "veins",
+          "dice": 0.5347,
+          "iou": 0.3649,
+          "hd95": 40.23,
+          "found": true
+        },
+        {
+          "organ": "aorta",
+          "dice": 0.7403,
+          "iou": 0.5876,
+          "hd95": 10.32,
+          "found": true
+        },
+        {
+          "organ": "stomach",
+          "dice": 0.902,
+          "iou": 0.8214,
+          "hd95": 180.39,
+          "found": true
+        },
+        {
+          "organ": "right kidney",
+          "dice": 0.9213,
+          "iou": 0.854,
+          "hd95": 7.0,
+          "found": true
+        },
+        {
+          "organ": "gallbladder",
+          "dice": 0.7568,
+          "iou": 0.6088,
+          "hd95": 16.11,
+          "found": true
+        },
+        {
+          "organ": "pancreas",
+          "dice": 0.5762,
+          "iou": 0.4047,
+          "hd95": 64.55,
+          "found": true
+        },
+        {
+          "organ": "left kidney",
+          "dice": 0.9412,
+          "iou": 0.8889,
+          "hd95": 7.81,
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "0004",
+      "source": "BTCV",
+      "modality": "CT-abdomen",
+      "organs": [
+        {
+          "organ": "right kidney",
+          "dice": 0.0,
+          "iou": 0.0,
+          "hd95": 416.1,
+          "found": true
+        },
+        {
+          "organ": "aorta",
+          "dice": 0.9329,
+          "iou": 0.8743,
+          "hd95": 4.47,
+          "found": true
+        },
+        {
+          "organ": "inferior vena cava",
+          "dice": 0.9054,
+          "iou": 0.8272,
+          "hd95": 5.33,
+          "found": true
+        },
+        {
+          "organ": "left kidney",
+          "dice": 0.8618,
+          "iou": 0.7572,
+          "hd95": 9.0,
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "0005",
+      "source": "BTCV",
+      "modality": "CT-abdomen",
+      "organs": [
+        {
+          "organ": "spleen",
+          "dice": 0.943,
+          "iou": 0.8922,
+          "hd95": 8.31,
+          "found": true
+        },
+        {
+          "organ": "esophagus",
+          "dice": 0.8507,
+          "iou": 0.7401,
+          "hd95": 7.0,
+          "found": true
+        },
+        {
+          "organ": "inferior vena cava",
+          "dice": 0.0739,
+          "iou": 0.0383,
+          "hd95": 169.83,
+          "found": true
+        },
+        {
+          "organ": "liver",
+          "dice": 0.0,
+          "iou": 0.0,
+          "hd95": 474.92,
+          "found": true
+        },
+        {
+          "organ": "stomach",
+          "dice": 0.4094,
+          "iou": 0.2574,
+          "hd95": 147.36,
+          "found": true
+        },
+        {
+          "organ": "aorta",
+          "dice": 0.5252,
+          "iou": 0.3562,
+          "hd95": 103.82,
+          "found": true
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "mean_dice": 0.6824,
+    "mean_iou": 0.5901,
+    "mean_hd95": 77.45,
+    "n_organs_evaluated": 27,
+    "by_organ_dice": {
+      "aorta": 0.7336,
+      "esophagus": 0.8507,
+      "gallbladder": 0.7568,
+      "inferior vena cava": 0.539,
+      "left kidney": 0.9015,
+      "liver": 0.6384,
+      "pancreas": 0.5762,
+      "right kidney": 0.6829,
+      "spleen": 0.943,
+      "stomach": 0.6557,
+      "veins": 0.5347
+    }
+  }
+}

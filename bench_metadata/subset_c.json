@@ -1,0 +1,2622 @@
+{
+  "subset": "C_hierarchical_gcg_expanded",
+  "description": "Expanded hierarchical GCG evaluation (P2-1)",
+  "note": "Organ masks derived via thresholding; lesion masks from dataset GT",
+  "statistics": {
+    "num_images": 100,
+    "by_dataset": {
+      "COVID-19_CT": 50,
+      "LGG": 50
+    },
+    "by_modality": {
+      "CT-lung": 50,
+      "MRI-brain": 50
+    },
+    "containment_stats": {
+      "contained": 50,
+      "not_contained": 50
+    }
+  },
+  "entries": [
+    {
+      "id": "0001",
+      "image_file": "0001.png",
+      "organ_mask_file": "0001_organ.png",
+      "lesion_mask_file": "0001_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          293.4,
+          484.5
+        ],
+        "lesion_centroid": [
+          728.9,
+          368.0
+        ],
+        "relative_position": "above and right",
+        "relative_description": "above and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located above and to the right of the lung."
+    },
+    {
+      "id": "0002",
+      "image_file": "0002.png",
+      "organ_mask_file": "0002_organ.png",
+      "lesion_mask_file": "0002_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          297.8,
+          473.1
+        ],
+        "lesion_centroid": [
+          566.0,
+          817.1
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0003",
+      "image_file": "0003.png",
+      "organ_mask_file": "0003_organ.png",
+      "lesion_mask_file": "0003_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          230.0,
+          501.2
+        ],
+        "lesion_centroid": [
+          641.9,
+          528.0
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0004",
+      "image_file": "0004.png",
+      "organ_mask_file": "0004_organ.png",
+      "lesion_mask_file": "0004_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          230.4,
+          490.3
+        ],
+        "lesion_centroid": [
+          616.4,
+          536.5
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0005",
+      "image_file": "0005.png",
+      "organ_mask_file": "0005_organ.png",
+      "lesion_mask_file": "0005_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          316.7,
+          507.1
+        ],
+        "lesion_centroid": [
+          655.2,
+          526.3
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0006",
+      "image_file": "0006.png",
+      "organ_mask_file": "0006_organ.png",
+      "lesion_mask_file": "0006_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          354.7,
+          483.6
+        ],
+        "lesion_centroid": [
+          661.5,
+          331.7
+        ],
+        "relative_position": "above and right",
+        "relative_description": "above and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located above and to the right of the lung."
+    },
+    {
+      "id": "0007",
+      "image_file": "0007.png",
+      "organ_mask_file": "0007_organ.png",
+      "lesion_mask_file": "0007_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          305.8,
+          491.6
+        ],
+        "lesion_centroid": [
+          641.6,
+          544.7
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0008",
+      "image_file": "0008.png",
+      "organ_mask_file": "0008_organ.png",
+      "lesion_mask_file": "0008_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          341.0,
+          457.4
+        ],
+        "lesion_centroid": [
+          654.0,
+          602.3
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0009",
+      "image_file": "0009.png",
+      "organ_mask_file": "0009_organ.png",
+      "lesion_mask_file": "0009_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          258.2,
+          528.0
+        ],
+        "lesion_centroid": [
+          629.2,
+          564.2
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0010",
+      "image_file": "0010.png",
+      "organ_mask_file": "0010_organ.png",
+      "lesion_mask_file": "0010_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          267.4,
+          479.4
+        ],
+        "lesion_centroid": [
+          621.0,
+          567.0
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0011",
+      "image_file": "0011.png",
+      "organ_mask_file": "0011_organ.png",
+      "lesion_mask_file": "0011_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          302.6,
+          484.7
+        ],
+        "lesion_centroid": [
+          571.4,
+          815.3
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0012",
+      "image_file": "0012.png",
+      "organ_mask_file": "0012_organ.png",
+      "lesion_mask_file": "0012_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          232.9,
+          499.0
+        ],
+        "lesion_centroid": [
+          665.1,
+          501.7
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0013",
+      "image_file": "0013.png",
+      "organ_mask_file": "0013_organ.png",
+      "lesion_mask_file": "0013_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          243.1,
+          482.3
+        ],
+        "lesion_centroid": [
+          650.6,
+          544.2
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0014",
+      "image_file": "0014.png",
+      "organ_mask_file": "0014_organ.png",
+      "lesion_mask_file": "0014_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          271.6,
+          480.8
+        ],
+        "lesion_centroid": [
+          623.5,
+          555.4
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0015",
+      "image_file": "0015.png",
+      "organ_mask_file": "0015_organ.png",
+      "lesion_mask_file": "0015_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          232.9,
+          480.8
+        ],
+        "lesion_centroid": [
+          630.2,
+          538.6
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0016",
+      "image_file": "0016.png",
+      "organ_mask_file": "0016_organ.png",
+      "lesion_mask_file": "0016_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          233.2,
+          496.3
+        ],
+        "lesion_centroid": [
+          673.1,
+          498.7
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0017",
+      "image_file": "0017.png",
+      "organ_mask_file": "0017_organ.png",
+      "lesion_mask_file": "0017_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          280.9,
+          496.3
+        ],
+        "lesion_centroid": [
+          741.0,
+          363.4
+        ],
+        "relative_position": "above and right",
+        "relative_description": "above and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located above and to the right of the lung."
+    },
+    {
+      "id": "0018",
+      "image_file": "0018.png",
+      "organ_mask_file": "0018_organ.png",
+      "lesion_mask_file": "0018_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          363.6,
+          500.7
+        ],
+        "lesion_centroid": [
+          687.0,
+          390.1
+        ],
+        "relative_position": "above and right",
+        "relative_description": "above and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located above and to the right of the lung."
+    },
+    {
+      "id": "0019",
+      "image_file": "0019.png",
+      "organ_mask_file": "0019_organ.png",
+      "lesion_mask_file": "0019_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          296.9,
+          470.7
+        ],
+        "lesion_centroid": [
+          648.3,
+          531.7
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0020",
+      "image_file": "0020.png",
+      "organ_mask_file": "0020_organ.png",
+      "lesion_mask_file": "0020_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          327.8,
+          482.5
+        ],
+        "lesion_centroid": [
+          590.8,
+          767.5
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0021",
+      "image_file": "0021.png",
+      "organ_mask_file": "0021_organ.png",
+      "lesion_mask_file": "0021_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          232.5,
+          503.4
+        ],
+        "lesion_centroid": [
+          655.8,
+          514.4
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0022",
+      "image_file": "0022.png",
+      "organ_mask_file": "0022_organ.png",
+      "lesion_mask_file": "0022_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          275.0,
+          459.4
+        ],
+        "lesion_centroid": [
+          647.2,
+          559.3
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0023",
+      "image_file": "0023.png",
+      "organ_mask_file": "0023_organ.png",
+      "lesion_mask_file": "0023_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          224.0,
+          482.2
+        ],
+        "lesion_centroid": [
+          651.1,
+          530.4
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0024",
+      "image_file": "0024.png",
+      "organ_mask_file": "0024_organ.png",
+      "lesion_mask_file": "0024_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          238.3,
+          502.3
+        ],
+        "lesion_centroid": [
+          684.4,
+          567.0
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0025",
+      "image_file": "0025.png",
+      "organ_mask_file": "0025_organ.png",
+      "lesion_mask_file": "0025_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          360.0,
+          454.7
+        ],
+        "lesion_centroid": [
+          663.3,
+          621.6
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0026",
+      "image_file": "0026.png",
+      "organ_mask_file": "0026_organ.png",
+      "lesion_mask_file": "0026_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          247.7,
+          514.2
+        ],
+        "lesion_centroid": [
+          690.9,
+          534.0
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0027",
+      "image_file": "0027.png",
+      "organ_mask_file": "0027_organ.png",
+      "lesion_mask_file": "0027_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          258.0,
+          482.0
+        ],
+        "lesion_centroid": [
+          625.0,
+          565.3
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0028",
+      "image_file": "0028.png",
+      "organ_mask_file": "0028_organ.png",
+      "lesion_mask_file": "0028_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          281.2,
+          497.2
+        ],
+        "lesion_centroid": [
+          734.0,
+          425.1
+        ],
+        "relative_position": "above and right",
+        "relative_description": "above and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located above and to the right of the lung."
+    },
+    {
+      "id": "0029",
+      "image_file": "0029.png",
+      "organ_mask_file": "0029_organ.png",
+      "lesion_mask_file": "0029_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          347.8,
+          480.6
+        ],
+        "lesion_centroid": [
+          626.2,
+          637.8
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0030",
+      "image_file": "0030.png",
+      "organ_mask_file": "0030_organ.png",
+      "lesion_mask_file": "0030_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          225.5,
+          488.8
+        ],
+        "lesion_centroid": [
+          616.1,
+          540.7
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0031",
+      "image_file": "0031.png",
+      "organ_mask_file": "0031_organ.png",
+      "lesion_mask_file": "0031_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          313.7,
+          473.4
+        ],
+        "lesion_centroid": [
+          658.7,
+          529.8
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0032",
+      "image_file": "0032.png",
+      "organ_mask_file": "0032_organ.png",
+      "lesion_mask_file": "0032_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          316.9,
+          487.5
+        ],
+        "lesion_centroid": [
+          640.7,
+          540.9
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0033",
+      "image_file": "0033.png",
+      "organ_mask_file": "0033_organ.png",
+      "lesion_mask_file": "0033_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          303.3,
+          466.5
+        ],
+        "lesion_centroid": [
+          563.0,
+          816.4
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0034",
+      "image_file": "0034.png",
+      "organ_mask_file": "0034_organ.png",
+      "lesion_mask_file": "0034_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          300.8,
+          485.4
+        ],
+        "lesion_centroid": [
+          572.4,
+          793.8
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0035",
+      "image_file": "0035.png",
+      "organ_mask_file": "0035_organ.png",
+      "lesion_mask_file": "0035_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          346.5,
+          497.1
+        ],
+        "lesion_centroid": [
+          636.0,
+          610.2
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0036",
+      "image_file": "0036.png",
+      "organ_mask_file": "0036_organ.png",
+      "lesion_mask_file": "0036_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          311.3,
+          481.6
+        ],
+        "lesion_centroid": [
+          665.1,
+          563.5
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0037",
+      "image_file": "0037.png",
+      "organ_mask_file": "0037_organ.png",
+      "lesion_mask_file": "0037_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          232.0,
+          481.2
+        ],
+        "lesion_centroid": [
+          623.6,
+          532.8
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0038",
+      "image_file": "0038.png",
+      "organ_mask_file": "0038_organ.png",
+      "lesion_mask_file": "0038_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          302.2,
+          469.9
+        ],
+        "lesion_centroid": [
+          646.7,
+          519.3
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0039",
+      "image_file": "0039.png",
+      "organ_mask_file": "0039_organ.png",
+      "lesion_mask_file": "0039_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          279.0,
+          500.0
+        ],
+        "lesion_centroid": [
+          740.2,
+          467.8
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0040",
+      "image_file": "0040.png",
+      "organ_mask_file": "0040_organ.png",
+      "lesion_mask_file": "0040_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          282.5,
+          490.7
+        ],
+        "lesion_centroid": [
+          650.1,
+          524.4
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0041",
+      "image_file": "0041.png",
+      "organ_mask_file": "0041_organ.png",
+      "lesion_mask_file": "0041_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          326.3,
+          494.2
+        ],
+        "lesion_centroid": [
+          645.7,
+          678.0
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0042",
+      "image_file": "0042.png",
+      "organ_mask_file": "0042_organ.png",
+      "lesion_mask_file": "0042_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          300.1,
+          483.8
+        ],
+        "lesion_centroid": [
+          622.8,
+          743.4
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0043",
+      "image_file": "0043.png",
+      "organ_mask_file": "0043_organ.png",
+      "lesion_mask_file": "0043_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          225.8,
+          486.7
+        ],
+        "lesion_centroid": [
+          627.2,
+          557.6
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0044",
+      "image_file": "0044.png",
+      "organ_mask_file": "0044_organ.png",
+      "lesion_mask_file": "0044_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          307.1,
+          490.3
+        ],
+        "lesion_centroid": [
+          642.3,
+          535.3
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0045",
+      "image_file": "0045.png",
+      "organ_mask_file": "0045_organ.png",
+      "lesion_mask_file": "0045_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          282.0,
+          491.5
+        ],
+        "lesion_centroid": [
+          725.6,
+          390.4
+        ],
+        "relative_position": "above and right",
+        "relative_description": "above and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located above and to the right of the lung."
+    },
+    {
+      "id": "0046",
+      "image_file": "0046.png",
+      "organ_mask_file": "0046_organ.png",
+      "lesion_mask_file": "0046_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          280.8,
+          493.9
+        ],
+        "lesion_centroid": [
+          721.6,
+          496.0
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0047",
+      "image_file": "0047.png",
+      "organ_mask_file": "0047_organ.png",
+      "lesion_mask_file": "0047_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          312.7,
+          488.7
+        ],
+        "lesion_centroid": [
+          644.6,
+          549.1
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0048",
+      "image_file": "0048.png",
+      "organ_mask_file": "0048_organ.png",
+      "lesion_mask_file": "0048_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          229.7,
+          501.0
+        ],
+        "lesion_centroid": [
+          638.1,
+          519.8
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0049",
+      "image_file": "0049.png",
+      "organ_mask_file": "0049_organ.png",
+      "lesion_mask_file": "0049_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          367.9,
+          448.7
+        ],
+        "lesion_centroid": [
+          622.9,
+          643.8
+        ],
+        "relative_position": "below and right",
+        "relative_description": "below and to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located below and to the right of the lung."
+    },
+    {
+      "id": "0050",
+      "image_file": "0050.png",
+      "organ_mask_file": "0050_organ.png",
+      "lesion_mask_file": "0050_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "organ_name": "lung",
+      "lesion_name": "COVID-19 infection",
+      "lesion_description": "COVID-19 infection in lung CT",
+      "relations": {
+        "containment_ratio": 0.0,
+        "contained": false,
+        "organ_centroid": [
+          233.7,
+          495.8
+        ],
+        "lesion_centroid": [
+          641.8,
+          545.5
+        ],
+        "relative_position": "right",
+        "relative_description": "to the right of the lung"
+      },
+      "reference_report": "The image shows lung. Further analysis reveals COVID-19 infection in lung CT. The infection is located to the right of the lung."
+    },
+    {
+      "id": "0051",
+      "image_file": "0051.png",
+      "organ_mask_file": "0051_organ.png",
+      "lesion_mask_file": "0051_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          511.5,
+          461.3
+        ],
+        "lesion_centroid": [
+          628.2,
+          443.6
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0052",
+      "image_file": "0052.png",
+      "organ_mask_file": "0052_organ.png",
+      "lesion_mask_file": "0052_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          512.1,
+          537.7
+        ],
+        "lesion_centroid": [
+          653.8,
+          517.5
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0053",
+      "image_file": "0053.png",
+      "organ_mask_file": "0053_organ.png",
+      "lesion_mask_file": "0053_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          527.4,
+          529.7
+        ],
+        "lesion_centroid": [
+          332.8,
+          596.7
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0054",
+      "image_file": "0054.png",
+      "organ_mask_file": "0054_organ.png",
+      "lesion_mask_file": "0054_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          517.5,
+          509.5
+        ],
+        "lesion_centroid": [
+          658.5,
+          458.8
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0055",
+      "image_file": "0055.png",
+      "organ_mask_file": "0055_organ.png",
+      "lesion_mask_file": "0055_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          503.4,
+          591.8
+        ],
+        "lesion_centroid": [
+          620.2,
+          498.0
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0056",
+      "image_file": "0056.png",
+      "organ_mask_file": "0056_organ.png",
+      "lesion_mask_file": "0056_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          509.3,
+          544.8
+        ],
+        "lesion_centroid": [
+          651.6,
+          524.0
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0057",
+      "image_file": "0057.png",
+      "organ_mask_file": "0057_organ.png",
+      "lesion_mask_file": "0057_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          517.6,
+          511.8
+        ],
+        "lesion_centroid": [
+          611.2,
+          426.2
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0058",
+      "image_file": "0058.png",
+      "organ_mask_file": "0058_organ.png",
+      "lesion_mask_file": "0058_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          489.4,
+          504.0
+        ],
+        "lesion_centroid": [
+          660.8,
+          568.8
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0059",
+      "image_file": "0059.png",
+      "organ_mask_file": "0059_organ.png",
+      "lesion_mask_file": "0059_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          519.6,
+          546.7
+        ],
+        "lesion_centroid": [
+          616.7,
+          555.5
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0060",
+      "image_file": "0060.png",
+      "organ_mask_file": "0060_organ.png",
+      "lesion_mask_file": "0060_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          532.6,
+          516.5
+        ],
+        "lesion_centroid": [
+          440.1,
+          399.5
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0061",
+      "image_file": "0061.png",
+      "organ_mask_file": "0061_organ.png",
+      "lesion_mask_file": "0061_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          517.7,
+          509.0
+        ],
+        "lesion_centroid": [
+          647.1,
+          447.8
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0062",
+      "image_file": "0062.png",
+      "organ_mask_file": "0062_organ.png",
+      "lesion_mask_file": "0062_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          516.0,
+          495.0
+        ],
+        "lesion_centroid": [
+          599.7,
+          425.1
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0063",
+      "image_file": "0063.png",
+      "organ_mask_file": "0063_organ.png",
+      "lesion_mask_file": "0063_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          501.9,
+          581.5
+        ],
+        "lesion_centroid": [
+          613.4,
+          497.9
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0064",
+      "image_file": "0064.png",
+      "organ_mask_file": "0064_organ.png",
+      "lesion_mask_file": "0064_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          505.0,
+          484.7
+        ],
+        "lesion_centroid": [
+          605.6,
+          437.2
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0065",
+      "image_file": "0065.png",
+      "organ_mask_file": "0065_organ.png",
+      "lesion_mask_file": "0065_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          498.9,
+          509.4
+        ],
+        "lesion_centroid": [
+          676.4,
+          577.3
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0066",
+      "image_file": "0066.png",
+      "organ_mask_file": "0066_organ.png",
+      "lesion_mask_file": "0066_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          531.2,
+          549.4
+        ],
+        "lesion_centroid": [
+          646.3,
+          666.1
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0067",
+      "image_file": "0067.png",
+      "organ_mask_file": "0067_organ.png",
+      "lesion_mask_file": "0067_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          499.8,
+          574.8
+        ],
+        "lesion_centroid": [
+          631.5,
+          518.3
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0068",
+      "image_file": "0068.png",
+      "organ_mask_file": "0068_organ.png",
+      "lesion_mask_file": "0068_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          516.7,
+          536.0
+        ],
+        "lesion_centroid": [
+          697.5,
+          502.1
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0069",
+      "image_file": "0069.png",
+      "organ_mask_file": "0069_organ.png",
+      "lesion_mask_file": "0069_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          514.0,
+          518.1
+        ],
+        "lesion_centroid": [
+          659.8,
+          465.2
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0070",
+      "image_file": "0070.png",
+      "organ_mask_file": "0070_organ.png",
+      "lesion_mask_file": "0070_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          525.4,
+          471.6
+        ],
+        "lesion_centroid": [
+          736.1,
+          553.8
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0071",
+      "image_file": "0071.png",
+      "organ_mask_file": "0071_organ.png",
+      "lesion_mask_file": "0071_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          525.2,
+          550.9
+        ],
+        "lesion_centroid": [
+          642.8,
+          531.0
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0072",
+      "image_file": "0072.png",
+      "organ_mask_file": "0072_organ.png",
+      "lesion_mask_file": "0072_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          512.0,
+          486.6
+        ],
+        "lesion_centroid": [
+          644.4,
+          544.1
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0073",
+      "image_file": "0073.png",
+      "organ_mask_file": "0073_organ.png",
+      "lesion_mask_file": "0073_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          514.5,
+          526.1
+        ],
+        "lesion_centroid": [
+          591.9,
+          625.2
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0074",
+      "image_file": "0074.png",
+      "organ_mask_file": "0074_organ.png",
+      "lesion_mask_file": "0074_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          531.6,
+          537.3
+        ],
+        "lesion_centroid": [
+          345.5,
+          607.7
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0075",
+      "image_file": "0075.png",
+      "organ_mask_file": "0075_organ.png",
+      "lesion_mask_file": "0075_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          535.3,
+          506.2
+        ],
+        "lesion_centroid": [
+          435.6,
+          402.8
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0076",
+      "image_file": "0076.png",
+      "organ_mask_file": "0076_organ.png",
+      "lesion_mask_file": "0076_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          529.7,
+          454.8
+        ],
+        "lesion_centroid": [
+          746.6,
+          530.8
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0077",
+      "image_file": "0077.png",
+      "organ_mask_file": "0077_organ.png",
+      "lesion_mask_file": "0077_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          518.0,
+          535.1
+        ],
+        "lesion_centroid": [
+          624.2,
+          503.9
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0078",
+      "image_file": "0078.png",
+      "organ_mask_file": "0078_organ.png",
+      "lesion_mask_file": "0078_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          563.0,
+          527.8
+        ],
+        "lesion_centroid": [
+          707.6,
+          529.5
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0079",
+      "image_file": "0079.png",
+      "organ_mask_file": "0079_organ.png",
+      "lesion_mask_file": "0079_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          526.1,
+          460.9
+        ],
+        "lesion_centroid": [
+          714.8,
+          576.6
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0080",
+      "image_file": "0080.png",
+      "organ_mask_file": "0080_organ.png",
+      "lesion_mask_file": "0080_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          522.2,
+          468.0
+        ],
+        "lesion_centroid": [
+          734.6,
+          564.5
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0081",
+      "image_file": "0081.png",
+      "organ_mask_file": "0081_organ.png",
+      "lesion_mask_file": "0081_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          529.2,
+          510.7
+        ],
+        "lesion_centroid": [
+          437.3,
+          392.7
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0082",
+      "image_file": "0082.png",
+      "organ_mask_file": "0082_organ.png",
+      "lesion_mask_file": "0082_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          543.1,
+          552.8
+        ],
+        "lesion_centroid": [
+          389.2,
+          668.6
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0083",
+      "image_file": "0083.png",
+      "organ_mask_file": "0083_organ.png",
+      "lesion_mask_file": "0083_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          540.0,
+          535.4
+        ],
+        "lesion_centroid": [
+          651.5,
+          660.6
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0084",
+      "image_file": "0084.png",
+      "organ_mask_file": "0084_organ.png",
+      "lesion_mask_file": "0084_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          502.1,
+          571.4
+        ],
+        "lesion_centroid": [
+          566.3,
+          455.6
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0085",
+      "image_file": "0085.png",
+      "organ_mask_file": "0085_organ.png",
+      "lesion_mask_file": "0085_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          542.4,
+          558.8
+        ],
+        "lesion_centroid": [
+          572.6,
+          411.6
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0086",
+      "image_file": "0086.png",
+      "organ_mask_file": "0086_organ.png",
+      "lesion_mask_file": "0086_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          541.3,
+          526.2
+        ],
+        "lesion_centroid": [
+          444.0,
+          395.7
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0087",
+      "image_file": "0087.png",
+      "organ_mask_file": "0087_organ.png",
+      "lesion_mask_file": "0087_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          499.2,
+          525.3
+        ],
+        "lesion_centroid": [
+          586.1,
+          425.4
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0088",
+      "image_file": "0088.png",
+      "organ_mask_file": "0088_organ.png",
+      "lesion_mask_file": "0088_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          516.9,
+          509.1
+        ],
+        "lesion_centroid": [
+          639.5,
+          475.9
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0089",
+      "image_file": "0089.png",
+      "organ_mask_file": "0089_organ.png",
+      "lesion_mask_file": "0089_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          539.4,
+          559.9
+        ],
+        "lesion_centroid": [
+          626.2,
+          657.4
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0090",
+      "image_file": "0090.png",
+      "organ_mask_file": "0090_organ.png",
+      "lesion_mask_file": "0090_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          535.2,
+          549.4
+        ],
+        "lesion_centroid": [
+          620.2,
+          354.5
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0091",
+      "image_file": "0091.png",
+      "organ_mask_file": "0091_organ.png",
+      "lesion_mask_file": "0091_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          539.6,
+          550.9
+        ],
+        "lesion_centroid": [
+          396.9,
+          641.3
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0092",
+      "image_file": "0092.png",
+      "organ_mask_file": "0092_organ.png",
+      "lesion_mask_file": "0092_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          502.7,
+          550.9
+        ],
+        "lesion_centroid": [
+          618.6,
+          530.5
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0093",
+      "image_file": "0093.png",
+      "organ_mask_file": "0093_organ.png",
+      "lesion_mask_file": "0093_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          533.5,
+          540.1
+        ],
+        "lesion_centroid": [
+          551.3,
+          346.0
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0094",
+      "image_file": "0094.png",
+      "organ_mask_file": "0094_organ.png",
+      "lesion_mask_file": "0094_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          515.6,
+          511.9
+        ],
+        "lesion_centroid": [
+          654.8,
+          464.5
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0095",
+      "image_file": "0095.png",
+      "organ_mask_file": "0095_organ.png",
+      "lesion_mask_file": "0095_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          501.7,
+          585.6
+        ],
+        "lesion_centroid": [
+          622.9,
+          495.5
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0096",
+      "image_file": "0096.png",
+      "organ_mask_file": "0096_organ.png",
+      "lesion_mask_file": "0096_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          518.6,
+          527.6
+        ],
+        "lesion_centroid": [
+          643.4,
+          474.8
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0097",
+      "image_file": "0097.png",
+      "organ_mask_file": "0097_organ.png",
+      "lesion_mask_file": "0097_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          544.5,
+          462.3
+        ],
+        "lesion_centroid": [
+          710.9,
+          569.2
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0098",
+      "image_file": "0098.png",
+      "organ_mask_file": "0098_organ.png",
+      "lesion_mask_file": "0098_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          514.3,
+          511.5
+        ],
+        "lesion_centroid": [
+          626.8,
+          569.5
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0099",
+      "image_file": "0099.png",
+      "organ_mask_file": "0099_organ.png",
+      "lesion_mask_file": "0099_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "lower-grade glioma in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          492.5,
+          573.5
+        ],
+        "lesion_centroid": [
+          615.5,
+          485.9
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals lower-grade glioma in brain MRI-FLAIR. The tumor is located inside the brain."
+    },
+    {
+      "id": "0100",
+      "image_file": "0100.png",
+      "organ_mask_file": "0100_organ.png",
+      "lesion_mask_file": "0100_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "organ_name": "brain",
+      "lesion_name": "brain tumor",
+      "lesion_description": "tumor in brain MRI-FLAIR",
+      "relations": {
+        "containment_ratio": 1.0,
+        "contained": true,
+        "organ_centroid": [
+          527.0,
+          481.3
+        ],
+        "lesion_centroid": [
+          423.8,
+          386.9
+        ],
+        "relative_position": "inside",
+        "relative_description": "inside the brain"
+      },
+      "reference_report": "The image shows brain. Further analysis reveals tumor in brain MRI-FLAIR. The tumor is located inside the brain."
+    }
+  ]
+}

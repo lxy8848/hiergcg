@@ -1,0 +1,1432 @@
+{
+  "subset": "B_lesion_localization",
+  "description": "Lesion localization evaluation set",
+  "num_images": 100,
+  "statistics": {
+    "by_dataset": {
+      "LGG": 30,
+      "COVID-19_CT": 25,
+      "GlaS": 20,
+      "CDD-CESM": 15,
+      "UWaterlooSkinCancer": 10
+    },
+    "by_modality": {
+      "MRI-brain": 30,
+      "CT-lung": 25,
+      "pathology-colon": 20,
+      "mammography": 15,
+      "dermoscopy": 10
+    },
+    "by_lesion_type": {
+      "brain tumor": 30,
+      "COVID infection": 25,
+      "gland": 20,
+      "breast lesion": 15,
+      "skin lesion": 10
+    },
+    "total_lesions": 100,
+    "avg_lesion_area": 138662
+  },
+  "entries": [
+    {
+      "id": "0001",
+      "image_file": "0001.png",
+      "mask_file": "0001_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 19280
+    },
+    {
+      "id": "0002",
+      "image_file": "0002.png",
+      "mask_file": "0002_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 8064
+    },
+    {
+      "id": "0003",
+      "image_file": "0003.png",
+      "mask_file": "0003_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "lower-grade glioma in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 32208
+    },
+    {
+      "id": "0004",
+      "image_file": "0004.png",
+      "mask_file": "0004_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "lower-grade glioma in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 2896
+    },
+    {
+      "id": "0005",
+      "image_file": "0005.png",
+      "mask_file": "0005_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "lower-grade glioma in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 32368
+    },
+    {
+      "id": "0006",
+      "image_file": "0006.png",
+      "mask_file": "0006_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 31232
+    },
+    {
+      "id": "0007",
+      "image_file": "0007.png",
+      "mask_file": "0007_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 18816
+    },
+    {
+      "id": "0008",
+      "image_file": "0008.png",
+      "mask_file": "0008_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 60048
+    },
+    {
+      "id": "0009",
+      "image_file": "0009.png",
+      "mask_file": "0009_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 70720
+    },
+    {
+      "id": "0010",
+      "image_file": "0010.png",
+      "mask_file": "0010_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 15184
+    },
+    {
+      "id": "0011",
+      "image_file": "0011.png",
+      "mask_file": "0011_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 63392
+    },
+    {
+      "id": "0012",
+      "image_file": "0012.png",
+      "mask_file": "0012_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "lower-grade glioma in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 14336
+    },
+    {
+      "id": "0013",
+      "image_file": "0013.png",
+      "mask_file": "0013_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 24560
+    },
+    {
+      "id": "0014",
+      "image_file": "0014.png",
+      "mask_file": "0014_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "lower-grade glioma in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 4240
+    },
+    {
+      "id": "0015",
+      "image_file": "0015.png",
+      "mask_file": "0015_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "lower-grade glioma in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 22144
+    },
+    {
+      "id": "0016",
+      "image_file": "0016.png",
+      "mask_file": "0016_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 25152
+    },
+    {
+      "id": "0017",
+      "image_file": "0017.png",
+      "mask_file": "0017_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "lower-grade glioma in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 28224
+    },
+    {
+      "id": "0018",
+      "image_file": "0018.png",
+      "mask_file": "0018_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "lower-grade glioma in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 8544
+    },
+    {
+      "id": "0019",
+      "image_file": "0019.png",
+      "mask_file": "0019_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 9136
+    },
+    {
+      "id": "0020",
+      "image_file": "0020.png",
+      "mask_file": "0020_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "lower-grade glioma in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 4272
+    },
+    {
+      "id": "0021",
+      "image_file": "0021.png",
+      "mask_file": "0021_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "lower-grade glioma in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 2656
+    },
+    {
+      "id": "0022",
+      "image_file": "0022.png",
+      "mask_file": "0022_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 87728
+    },
+    {
+      "id": "0023",
+      "image_file": "0023.png",
+      "mask_file": "0023_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 101184
+    },
+    {
+      "id": "0024",
+      "image_file": "0024.png",
+      "mask_file": "0024_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 19616
+    },
+    {
+      "id": "0025",
+      "image_file": "0025.png",
+      "mask_file": "0025_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "lower-grade glioma in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 7104
+    },
+    {
+      "id": "0026",
+      "image_file": "0026.png",
+      "mask_file": "0026_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "lower-grade glioma in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 35376
+    },
+    {
+      "id": "0027",
+      "image_file": "0027.png",
+      "mask_file": "0027_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 15808
+    },
+    {
+      "id": "0028",
+      "image_file": "0028.png",
+      "mask_file": "0028_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 14688
+    },
+    {
+      "id": "0029",
+      "image_file": "0029.png",
+      "mask_file": "0029_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 39552
+    },
+    {
+      "id": "0030",
+      "image_file": "0030.png",
+      "mask_file": "0030_lesion.png",
+      "source_dataset": "LGG",
+      "modality": "MRI-brain",
+      "lesion_type": "brain tumor",
+      "description": "tumor in brain MRI-FLAIR",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 85328
+    },
+    {
+      "id": "0031",
+      "image_file": "0031.png",
+      "mask_file": "0031_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 81944
+    },
+    {
+      "id": "0032",
+      "image_file": "0032.png",
+      "mask_file": "0032_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 7592
+    },
+    {
+      "id": "0033",
+      "image_file": "0033.png",
+      "mask_file": "0033_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 81467
+    },
+    {
+      "id": "0034",
+      "image_file": "0034.png",
+      "mask_file": "0034_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 20309
+    },
+    {
+      "id": "0035",
+      "image_file": "0035.png",
+      "mask_file": "0035_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 25955
+    },
+    {
+      "id": "0036",
+      "image_file": "0036.png",
+      "mask_file": "0036_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 23548
+    },
+    {
+      "id": "0037",
+      "image_file": "0037.png",
+      "mask_file": "0037_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 8068
+    },
+    {
+      "id": "0038",
+      "image_file": "0038.png",
+      "mask_file": "0038_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 50932
+    },
+    {
+      "id": "0039",
+      "image_file": "0039.png",
+      "mask_file": "0039_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 84888
+    },
+    {
+      "id": "0040",
+      "image_file": "0040.png",
+      "mask_file": "0040_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 54205
+    },
+    {
+      "id": "0041",
+      "image_file": "0041.png",
+      "mask_file": "0041_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 53380
+    },
+    {
+      "id": "0042",
+      "image_file": "0042.png",
+      "mask_file": "0042_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 6424
+    },
+    {
+      "id": "0043",
+      "image_file": "0043.png",
+      "mask_file": "0043_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 1544
+    },
+    {
+      "id": "0044",
+      "image_file": "0044.png",
+      "mask_file": "0044_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 70510
+    },
+    {
+      "id": "0045",
+      "image_file": "0045.png",
+      "mask_file": "0045_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 39853
+    },
+    {
+      "id": "0046",
+      "image_file": "0046.png",
+      "mask_file": "0046_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 10988
+    },
+    {
+      "id": "0047",
+      "image_file": "0047.png",
+      "mask_file": "0047_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 53744
+    },
+    {
+      "id": "0048",
+      "image_file": "0048.png",
+      "mask_file": "0048_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 5316
+    },
+    {
+      "id": "0049",
+      "image_file": "0049.png",
+      "mask_file": "0049_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 7956
+    },
+    {
+      "id": "0050",
+      "image_file": "0050.png",
+      "mask_file": "0050_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 6512
+    },
+    {
+      "id": "0051",
+      "image_file": "0051.png",
+      "mask_file": "0051_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 93375
+    },
+    {
+      "id": "0052",
+      "image_file": "0052.png",
+      "mask_file": "0052_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 30637
+    },
+    {
+      "id": "0053",
+      "image_file": "0053.png",
+      "mask_file": "0053_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 2000
+    },
+    {
+      "id": "0054",
+      "image_file": "0054.png",
+      "mask_file": "0054_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 3304
+    },
+    {
+      "id": "0055",
+      "image_file": "0055.png",
+      "mask_file": "0055_lesion.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "lesion_type": "COVID infection",
+      "description": "COVID-19 infection in lung CT",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 5708
+    },
+    {
+      "id": "0056",
+      "image_file": "0056.png",
+      "mask_file": "0056_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 416298
+    },
+    {
+      "id": "0057",
+      "image_file": "0057.png",
+      "mask_file": "0057_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 655848
+    },
+    {
+      "id": "0058",
+      "image_file": "0058.png",
+      "mask_file": "0058_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 630365
+    },
+    {
+      "id": "0059",
+      "image_file": "0059.png",
+      "mask_file": "0059_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 575257
+    },
+    {
+      "id": "0060",
+      "image_file": "0060.png",
+      "mask_file": "0060_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 585618
+    },
+    {
+      "id": "0061",
+      "image_file": "0061.png",
+      "mask_file": "0061_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 377076
+    },
+    {
+      "id": "0062",
+      "image_file": "0062.png",
+      "mask_file": "0062_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 692465
+    },
+    {
+      "id": "0063",
+      "image_file": "0063.png",
+      "mask_file": "0063_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 361566
+    },
+    {
+      "id": "0064",
+      "image_file": "0064.png",
+      "mask_file": "0064_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 515319
+    },
+    {
+      "id": "0065",
+      "image_file": "0065.png",
+      "mask_file": "0065_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 900652
+    },
+    {
+      "id": "0066",
+      "image_file": "0066.png",
+      "mask_file": "0066_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 568290
+    },
+    {
+      "id": "0067",
+      "image_file": "0067.png",
+      "mask_file": "0067_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 361509
+    },
+    {
+      "id": "0068",
+      "image_file": "0068.png",
+      "mask_file": "0068_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 419191
+    },
+    {
+      "id": "0069",
+      "image_file": "0069.png",
+      "mask_file": "0069_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 611654
+    },
+    {
+      "id": "0070",
+      "image_file": "0070.png",
+      "mask_file": "0070_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 161634
+    },
+    {
+      "id": "0071",
+      "image_file": "0071.png",
+      "mask_file": "0071_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 673672
+    },
+    {
+      "id": "0072",
+      "image_file": "0072.png",
+      "mask_file": "0072_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 603798
+    },
+    {
+      "id": "0073",
+      "image_file": "0073.png",
+      "mask_file": "0073_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 608184
+    },
+    {
+      "id": "0074",
+      "image_file": "0074.png",
+      "mask_file": "0074_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 668185
+    },
+    {
+      "id": "0075",
+      "image_file": "0075.png",
+      "mask_file": "0075_lesion.png",
+      "source_dataset": "GlaS",
+      "modality": "pathology-colon",
+      "lesion_type": "gland",
+      "description": "tissue-level gland in colon pathology",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 207867
+    },
+    {
+      "id": "0076",
+      "image_file": "0076.png",
+      "mask_file": "0076_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 207
+    },
+    {
+      "id": "0077",
+      "image_file": "0077.png",
+      "mask_file": "0077_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 15290
+    },
+    {
+      "id": "0078",
+      "image_file": "0078.png",
+      "mask_file": "0078_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 60048
+    },
+    {
+      "id": "0079",
+      "image_file": "0079.png",
+      "mask_file": "0079_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 73187
+    },
+    {
+      "id": "0080",
+      "image_file": "0080.png",
+      "mask_file": "0080_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 42234
+    },
+    {
+      "id": "0081",
+      "image_file": "0081.png",
+      "mask_file": "0081_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 2805
+    },
+    {
+      "id": "0082",
+      "image_file": "0082.png",
+      "mask_file": "0082_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 13328
+    },
+    {
+      "id": "0083",
+      "image_file": "0083.png",
+      "mask_file": "0083_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 2046
+    },
+    {
+      "id": "0084",
+      "image_file": "0084.png",
+      "mask_file": "0084_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 118503
+    },
+    {
+      "id": "0085",
+      "image_file": "0085.png",
+      "mask_file": "0085_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 123102
+    },
+    {
+      "id": "0086",
+      "image_file": "0086.png",
+      "mask_file": "0086_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 57944
+    },
+    {
+      "id": "0087",
+      "image_file": "0087.png",
+      "mask_file": "0087_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 1352
+    },
+    {
+      "id": "0088",
+      "image_file": "0088.png",
+      "mask_file": "0088_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 4048
+    },
+    {
+      "id": "0089",
+      "image_file": "0089.png",
+      "mask_file": "0089_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 63055
+    },
+    {
+      "id": "0090",
+      "image_file": "0090.png",
+      "mask_file": "0090_lesion.png",
+      "source_dataset": "CDD-CESM",
+      "modality": "mammography",
+      "lesion_type": "breast lesion",
+      "description": "lesion in breast mammography",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 4263
+    },
+    {
+      "id": "0091",
+      "image_file": "0091.png",
+      "mask_file": "0091_lesion.png",
+      "source_dataset": "UWaterlooSkinCancer",
+      "modality": "dermoscopy",
+      "lesion_type": "skin lesion",
+      "description": "lesion in skin dermoscopy",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 17684
+    },
+    {
+      "id": "0092",
+      "image_file": "0092.png",
+      "mask_file": "0092_lesion.png",
+      "source_dataset": "UWaterlooSkinCancer",
+      "modality": "dermoscopy",
+      "lesion_type": "skin lesion",
+      "description": "lesion in skin dermoscopy",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 15764
+    },
+    {
+      "id": "0093",
+      "image_file": "0093.png",
+      "mask_file": "0093_lesion.png",
+      "source_dataset": "UWaterlooSkinCancer",
+      "modality": "dermoscopy",
+      "lesion_type": "skin lesion",
+      "description": "lesion in skin dermoscopy",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 133480
+    },
+    {
+      "id": "0094",
+      "image_file": "0094.png",
+      "mask_file": "0094_lesion.png",
+      "source_dataset": "UWaterlooSkinCancer",
+      "modality": "dermoscopy",
+      "lesion_type": "skin lesion",
+      "description": "lesion in skin dermoscopy",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 50098
+    },
+    {
+      "id": "0095",
+      "image_file": "0095.png",
+      "mask_file": "0095_lesion.png",
+      "source_dataset": "UWaterlooSkinCancer",
+      "modality": "dermoscopy",
+      "lesion_type": "skin lesion",
+      "description": "lesion in skin dermoscopy",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 89385
+    },
+    {
+      "id": "0096",
+      "image_file": "0096.png",
+      "mask_file": "0096_lesion.png",
+      "source_dataset": "UWaterlooSkinCancer",
+      "modality": "dermoscopy",
+      "lesion_type": "skin lesion",
+      "description": "melanoma in skin dermoscopy",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 7387
+    },
+    {
+      "id": "0097",
+      "image_file": "0097.png",
+      "mask_file": "0097_lesion.png",
+      "source_dataset": "UWaterlooSkinCancer",
+      "modality": "dermoscopy",
+      "lesion_type": "skin lesion",
+      "description": "lesion in skin dermoscopy",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 36884
+    },
+    {
+      "id": "0098",
+      "image_file": "0098.png",
+      "mask_file": "0098_lesion.png",
+      "source_dataset": "UWaterlooSkinCancer",
+      "modality": "dermoscopy",
+      "lesion_type": "skin lesion",
+      "description": "melanoma in skin dermoscopy",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 416465
+    },
+    {
+      "id": "0099",
+      "image_file": "0099.png",
+      "mask_file": "0099_lesion.png",
+      "source_dataset": "UWaterlooSkinCancer",
+      "modality": "dermoscopy",
+      "lesion_type": "skin lesion",
+      "description": "lesion in skin dermoscopy",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 136907
+    },
+    {
+      "id": "0100",
+      "image_file": "0100.png",
+      "mask_file": "0100_lesion.png",
+      "source_dataset": "UWaterlooSkinCancer",
+      "modality": "dermoscopy",
+      "lesion_type": "skin lesion",
+      "description": "lesion in skin dermoscopy",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "lesion_area_px": 52270
+    }
+  ]
+}

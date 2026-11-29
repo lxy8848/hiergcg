@@ -1,0 +1,244 @@
+{
+  "subset": "c",
+  "results": [
+    {
+      "id": "0001",
+      "gt_containment": false,
+      "pred_containment": null,
+      "containment_correct": false,
+      "gt_position": "below and to the right of",
+      "pred_position": null,
+      "position_correct": false
+    },
+    {
+      "id": "0002",
+      "gt_containment": false,
+      "pred_containment": false,
+      "containment_correct": true,
+      "gt_position": "to the right of",
+      "pred_position": "centered",
+      "position_correct": false
+    },
+    {
+      "id": "0003",
+      "gt_containment": false,
+      "pred_containment": null,
+      "containment_correct": false,
+      "gt_position": "below and to the right of",
+      "pred_position": null,
+      "position_correct": false
+    },
+    {
+      "id": "0004",
+      "gt_containment": false,
+      "pred_containment": false,
+      "containment_correct": true,
+      "gt_position": "to the right of",
+      "pred_position": "below and left",
+      "position_correct": false
+    },
+    {
+      "id": "0005",
+      "gt_containment": false,
+      "pred_containment": null,
+      "containment_correct": false,
+      "gt_position": "to the right of",
+      "pred_position": null,
+      "position_correct": false
+    },
+    {
+      "id": "0006",
+      "gt_containment": false,
+      "pred_containment": true,
+      "containment_correct": false,
+      "gt_position": "to the right of",
+      "pred_position": "below",
+      "position_correct": false
+    },
+    {
+      "id": "0007",
+      "gt_containment": true,
+      "pred_containment": null,
+      "containment_correct": false,
+      "gt_position": "above",
+      "pred_position": null,
+      "position_correct": false
+    },
+    {
+      "id": "0008",
+      "gt_containment": true,
+      "pred_containment": false,
+      "containment_correct": false,
+      "gt_position": "to the right of",
+      "pred_position": "below and left",
+      "position_correct": false
+    },
+    {
+      "id": "0009",
+      "gt_containment": true,
+      "pred_containment": null,
+      "containment_correct": false,
+      "gt_position": "above",
+      "pred_position": null,
+      "position_correct": false
+    },
+    {
+      "id": "0010",
+      "gt_containment": true,
+      "pred_containment": true,
+      "containment_correct": true,
+      "gt_position": "below and to the left of",
+      "pred_position": "centered",
+      "position_correct": false
+    },
+    {
+      "id": "0011",
+      "gt_containment": true,
+      "pred_containment": true,
+      "containment_correct": true,
+      "gt_position": "to the left of",
+      "pred_position": "above",
+      "position_correct": false
+    },
+    {
+      "id": "0012",
+      "gt_containment": true,
+      "pred_containment": true,
+      "containment_correct": true,
+      "gt_position": "above and to the right of",
+      "pred_position": "centered",
+      "position_correct": false
+    },
+    {
+      "id": "0013",
+      "gt_containment": true,
+      "pred_containment": null,
+      "containment_correct": false,
+      "gt_position": "below and to the right of",
+      "pred_position": null,
+      "position_correct": false
+    },
+    {
+      "id": "0014",
+      "gt_containment": true,
+      "pred_containment": true,
+      "containment_correct": true,
+      "gt_position": "below and to the right of",
+      "pred_position": "centered",
+      "position_correct": false
+    },
+    {
+      "id": "0015",
+      "gt_containment": true,
+      "pred_containment": true,
+      "containment_correct": true,
+      "gt_position": "above",
+      "pred_position": "centered",
+      "position_correct": false
+    },
+    {
+      "id": "0016",
+      "gt_containment": true,
+      "pred_containment": true,
+      "containment_correct": true,
+      "gt_position": "below and to the left of",
+      "pred_position": "centered",
+      "position_correct": false
+    },
+    {
+      "id": "0017",
+      "gt_containment": true,
+      "pred_containment": true,
+      "containment_correct": true,
+      "gt_position": "above and to the left of",
+      "pred_position": "centered",
+      "position_correct": false
+    },
+    {
+      "id": "0018",
+      "gt_containment": true,
+      "pred_containment": null,
+      "containment_correct": false,
+      "gt_position": "below and to the right of",
+      "pred_position": null,
+      "position_correct": false
+    },
+    {
+      "id": "0019",
+      "gt_containment": true,
+      "pred_containment": null,
+      "containment_correct": false,
+      "gt_position": "below and to the left of",
+      "pred_position": null,
+      "position_correct": false
+    },
+    {
+      "id": "0020",
+      "gt_containment": true,
+      "pred_containment": null,
+      "containment_correct": false,
+      "gt_position": "below and to the right of",
+      "pred_position": null,
+      "position_correct": false
+    },
+    {
+      "id": "0021",
+      "gt_containment": true,
+      "pred_containment": false,
+      "containment_correct": false,
+      "gt_position": "below and to the right of",
+      "pred_position": "below and left",
+      "position_correct": true
+    },
+    {
+      "id": "0022",
+      "gt_containment": true,
+      "pred_containment": true,
+      "containment_correct": true,
+      "gt_position": "below and to the left of",
+      "pred_position": "centered",
+      "position_correct": false
+    },
+    {
+      "id": "0023",
+      "gt_containment": true,
+      "pred_containment": false,
+      "containment_correct": false,
+      "gt_position": "to the left of",
+      "pred_position": "below and right",
+      "position_correct": false
+    },
+    {
+      "id": "0024",
+      "gt_containment": true,
+      "pred_containment": null,
+      "containment_correct": false,
+      "gt_position": "below and to the right of",
+      "pred_position": null,
+      "position_correct": false
+    },
+    {
+      "id": "0025",
+      "gt_containment": true,
+      "pred_containment": null,
+      "containment_correct": false,
+      "gt_position": "to the right of",
+      "pred_position": null,
+      "position_correct": false
+    },
+    {
+      "id": "0026",
+      "gt_containment": true,
+      "pred_containment": false,
+      "containment_correct": false,
+      "gt_position": "above and to the left of",
+      "pred_position": "below and right",
+      "position_correct": false
+    }
+  ],
+  "summary": {
+    "containment_accuracy": 0.3846,
+    "position_accuracy": 0.0385,
+    "n_valid": 26
+  }
+}

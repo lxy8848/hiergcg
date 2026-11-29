@@ -1,0 +1,13 @@
+{
+  "rates_pct": {
+    "n": 100,
+    "report_generated": 100.0,
+    "fallback_no_lesion": 46.0,
+    "fallback_no_organ": 0.0,
+    "index_ok": 100.0,
+    "relation_ok": 100.0,
+    "entity_ok": 100.0,
+    "relation_rendered": 54.0
+  },
+  "problems": []
+}

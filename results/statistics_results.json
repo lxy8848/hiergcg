@@ -1,0 +1,30 @@
+{
+  "hiergcg": {
+    "organ_detection": {
+      "k": 100,
+      "n": 100
+    },
+    "lesion_mask_generation": {
+      "k": 54,
+      "n": 100
+    },
+    "e2e_success": {
+      "k": 30,
+      "n": 100
+    },
+    "conditional_containment": {
+      "k": 30,
+      "n": 54
+    }
+  },
+  "l1_paired": {
+    "matched_instances": 331,
+    "per_organ_mean": 0.7198957703927492,
+    "one_shot_mean": 0.2033486404833837,
+    "mean_diff": 0.5165471299093656,
+    "diff_bootstrap_ci": [
+      0.47554903323262837,
+      0.5570118655589124
+    ]
+  }
+}

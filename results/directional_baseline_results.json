@@ -1,0 +1,30 @@
+{
+  "oracle_centroid": {
+    "n": 50,
+    "strict_accuracy": 1.0,
+    "strict_correct": 50,
+    "loose_accuracy": 1.0,
+    "loose_correct": 50
+  },
+  "oracle_organ_relative": {
+    "n": 50,
+    "strict_accuracy": 0.06,
+    "strict_correct": 3,
+    "loose_accuracy": 0.36,
+    "loose_correct": 18
+  },
+  "pred_centroid": {
+    "n": 21,
+    "strict_accuracy": 0.0,
+    "strict_correct": 0,
+    "loose_accuracy": 0.1905,
+    "loose_correct": 4
+  },
+  "pred_organ_relative": {
+    "n": 21,
+    "strict_accuracy": 0.0,
+    "strict_correct": 0,
+    "loose_accuracy": 0.1905,
+    "loose_correct": 4
+  }
+}

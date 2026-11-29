@@ -1,0 +1,2877 @@
+{
+  "subset": "A_organ_segmentation",
+  "description": "Multi-organ segmentation evaluation set",
+  "num_images": 100,
+  "statistics": {
+    "by_dataset": {
+      "BTCV": 40,
+      "FH-PS-AOP": 30,
+      "aorta": 20,
+      "COVID-19_CT": 10
+    },
+    "by_modality": {
+      "CT-abdomen": 60,
+      "ultrasound": 30,
+      "CT-lung": 10
+    },
+    "total_organs": 331,
+    "avg_organs_per_image": 3.3
+  },
+  "entries": [
+    {
+      "id": "0001",
+      "image_file": "0001.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0001_organ1_inferior_vena_cava.png",
+          "area_px": 3292
+        },
+        {
+          "name": "liver",
+          "mask_file": "0001_organ2_liver.png",
+          "area_px": 32104
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0001_organ3_right_kidney.png",
+          "area_px": 3768
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0001_organ4_aorta.png",
+          "area_px": 2064
+        }
+      ]
+    },
+    {
+      "id": "0002",
+      "image_file": "0002.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0002_organ1_inferior_vena_cava.png",
+          "area_px": 3328
+        },
+        {
+          "name": "liver",
+          "mask_file": "0002_organ2_liver.png",
+          "area_px": 30496
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0002_organ3_right_kidney.png",
+          "area_px": 2272
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0002_organ4_aorta.png",
+          "area_px": 2076
+        }
+      ]
+    },
+    {
+      "id": "0003",
+      "image_file": "0003.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0003_organ1_inferior_vena_cava.png",
+          "area_px": 2144
+        },
+        {
+          "name": "liver",
+          "mask_file": "0003_organ2_liver.png",
+          "area_px": 67576
+        },
+        {
+          "name": "veins",
+          "mask_file": "0003_organ3_veins.png",
+          "area_px": 1960
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0003_organ4_aorta.png",
+          "area_px": 2308
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0003_organ5_stomach.png",
+          "area_px": 45360
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0003_organ6_right_kidney.png",
+          "area_px": 14656
+        },
+        {
+          "name": "gallbladder",
+          "mask_file": "0003_organ7_gallbladder.png",
+          "area_px": 2364
+        },
+        {
+          "name": "pancreas",
+          "mask_file": "0003_organ8_pancreas.png",
+          "area_px": 11972
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0003_organ9_left_kidney.png",
+          "area_px": 16748
+        }
+      ]
+    },
+    {
+      "id": "0004",
+      "image_file": "0004.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "right kidney",
+          "mask_file": "0004_organ1_right_kidney.png",
+          "area_px": 8712
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0004_organ2_aorta.png",
+          "area_px": 2780
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0004_organ3_inferior_vena_cava.png",
+          "area_px": 2768
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0004_organ4_left_kidney.png",
+          "area_px": 5968
+        }
+      ]
+    },
+    {
+      "id": "0005",
+      "image_file": "0005.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "spleen",
+          "mask_file": "0005_organ1_spleen.png",
+          "area_px": 36672
+        },
+        {
+          "name": "esophagus",
+          "mask_file": "0005_organ2_esophagus.png",
+          "area_px": 2576
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0005_organ3_inferior_vena_cava.png",
+          "area_px": 9044
+        },
+        {
+          "name": "liver",
+          "mask_file": "0005_organ4_liver.png",
+          "area_px": 12061
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0005_organ5_stomach.png",
+          "area_px": 5420
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0005_organ6_aorta.png",
+          "area_px": 5420
+        }
+      ]
+    },
+    {
+      "id": "0006",
+      "image_file": "0006.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0006_organ1_inferior_vena_cava.png",
+          "area_px": 2256
+        },
+        {
+          "name": "liver",
+          "mask_file": "0006_organ2_liver.png",
+          "area_px": 38648
+        },
+        {
+          "name": "gallbladder",
+          "mask_file": "0006_organ3_gallbladder.png",
+          "area_px": 1080
+        },
+        {
+          "name": "pancreas",
+          "mask_file": "0006_organ4_pancreas.png",
+          "area_px": 2840
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0006_organ5_aorta.png",
+          "area_px": 2116
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0006_organ6_right_kidney.png",
+          "area_px": 12228
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0006_organ7_stomach.png",
+          "area_px": 10108
+        }
+      ]
+    },
+    {
+      "id": "0007",
+      "image_file": "0007.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0007_organ1_inferior_vena_cava.png",
+          "area_px": 2420
+        },
+        {
+          "name": "pancreas",
+          "mask_file": "0007_organ2_pancreas.png",
+          "area_px": 4578
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0007_organ3_aorta.png",
+          "area_px": 2884
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0007_organ4_right_kidney.png",
+          "area_px": 11672
+        },
+        {
+          "name": "liver",
+          "mask_file": "0007_organ5_liver.png",
+          "area_px": 19540
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0007_organ6_left_kidney.png",
+          "area_px": 12251
+        }
+      ]
+    },
+    {
+      "id": "0008",
+      "image_file": "0008.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "liver",
+          "mask_file": "0008_organ1_liver.png",
+          "area_px": 145956
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0008_organ2_inferior_vena_cava.png",
+          "area_px": 3648
+        },
+        {
+          "name": "spleen",
+          "mask_file": "0008_organ3_spleen.png",
+          "area_px": 24748
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0008_organ4_left_kidney.png",
+          "area_px": 12076
+        },
+        {
+          "name": "right adrenal gland",
+          "mask_file": "0008_organ5_right_adrenal_gland.png",
+          "area_px": 2419
+        },
+        {
+          "name": "left adrenal gland",
+          "mask_file": "0008_organ6_left_adrenal_gland.png",
+          "area_px": 1144
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0008_organ7_stomach.png",
+          "area_px": 44656
+        },
+        {
+          "name": "veins",
+          "mask_file": "0008_organ8_veins.png",
+          "area_px": 3576
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0008_organ9_aorta.png",
+          "area_px": 3660
+        }
+      ]
+    },
+    {
+      "id": "0009",
+      "image_file": "0009.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "esophagus",
+          "mask_file": "0009_organ1_esophagus.png",
+          "area_px": 976
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0009_organ2_aorta.png",
+          "area_px": 3172
+        }
+      ]
+    },
+    {
+      "id": "0010",
+      "image_file": "0010.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0010_organ1_inferior_vena_cava.png",
+          "area_px": 2948
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0010_organ2_stomach.png",
+          "area_px": 27300
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0010_organ3_aorta.png",
+          "area_px": 2532
+        },
+        {
+          "name": "spleen",
+          "mask_file": "0010_organ4_spleen.png",
+          "area_px": 15952
+        },
+        {
+          "name": "liver",
+          "mask_file": "0010_organ5_liver.png",
+          "area_px": 100828
+        }
+      ]
+    },
+    {
+      "id": "0011",
+      "image_file": "0011.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "spleen",
+          "mask_file": "0011_organ1_spleen.png",
+          "area_px": 20572
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0011_organ2_stomach.png",
+          "area_px": 38020
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0011_organ3_right_kidney.png",
+          "area_px": 7608
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0011_organ4_left_kidney.png",
+          "area_px": 22432
+        },
+        {
+          "name": "veins",
+          "mask_file": "0011_organ5_veins.png",
+          "area_px": 2292
+        },
+        {
+          "name": "left adrenal gland",
+          "mask_file": "0011_organ6_left_adrenal_gland.png",
+          "area_px": 792
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0011_organ7_aorta.png",
+          "area_px": 3108
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0011_organ8_inferior_vena_cava.png",
+          "area_px": 4492
+        },
+        {
+          "name": "liver",
+          "mask_file": "0011_organ9_liver.png",
+          "area_px": 60132
+        },
+        {
+          "name": "pancreas",
+          "mask_file": "0011_organ10_pancreas.png",
+          "area_px": 19928
+        }
+      ]
+    },
+    {
+      "id": "0012",
+      "image_file": "0012.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "spleen",
+          "mask_file": "0012_organ1_spleen.png",
+          "area_px": 10736
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0012_organ2_inferior_vena_cava.png",
+          "area_px": 2088
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0012_organ3_stomach.png",
+          "area_px": 43916
+        },
+        {
+          "name": "liver",
+          "mask_file": "0012_organ4_liver.png",
+          "area_px": 94160
+        },
+        {
+          "name": "esophagus",
+          "mask_file": "0012_organ5_esophagus.png",
+          "area_px": 2188
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0012_organ6_aorta.png",
+          "area_px": 2776
+        }
+      ]
+    },
+    {
+      "id": "0013",
+      "image_file": "0013.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0013_organ1_inferior_vena_cava.png",
+          "area_px": 2872
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0013_organ2_right_kidney.png",
+          "area_px": 12708
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0013_organ3_left_kidney.png",
+          "area_px": 13811
+        },
+        {
+          "name": "liver",
+          "mask_file": "0013_organ4_liver.png",
+          "area_px": 47592
+        },
+        {
+          "name": "gallbladder",
+          "mask_file": "0013_organ5_gallbladder.png",
+          "area_px": 3568
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0013_organ6_stomach.png",
+          "area_px": 62524
+        },
+        {
+          "name": "pancreas",
+          "mask_file": "0013_organ7_pancreas.png",
+          "area_px": 4900
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0013_organ8_aorta.png",
+          "area_px": 2196
+        }
+      ]
+    },
+    {
+      "id": "0014",
+      "image_file": "0014.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "right adrenal gland",
+          "mask_file": "0014_organ1_right_adrenal_gland.png",
+          "area_px": 920
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0014_organ2_stomach.png",
+          "area_px": 41768
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0014_organ3_inferior_vena_cava.png",
+          "area_px": 2812
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0014_organ4_left_kidney.png",
+          "area_px": 2040
+        },
+        {
+          "name": "spleen",
+          "mask_file": "0014_organ5_spleen.png",
+          "area_px": 40703
+        },
+        {
+          "name": "left adrenal gland",
+          "mask_file": "0014_organ6_left_adrenal_gland.png",
+          "area_px": 1068
+        },
+        {
+          "name": "liver",
+          "mask_file": "0014_organ7_liver.png",
+          "area_px": 154400
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0014_organ8_aorta.png",
+          "area_px": 4272
+        }
+      ]
+    },
+    {
+      "id": "0015",
+      "image_file": "0015.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "stomach",
+          "mask_file": "0015_organ1_stomach.png",
+          "area_px": 29812
+        },
+        {
+          "name": "veins",
+          "mask_file": "0015_organ2_veins.png",
+          "area_px": 1780
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0015_organ3_inferior_vena_cava.png",
+          "area_px": 3032
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0015_organ4_aorta.png",
+          "area_px": 2624
+        },
+        {
+          "name": "liver",
+          "mask_file": "0015_organ5_liver.png",
+          "area_px": 103433
+        },
+        {
+          "name": "spleen",
+          "mask_file": "0015_organ6_spleen.png",
+          "area_px": 21096
+        }
+      ]
+    },
+    {
+      "id": "0016",
+      "image_file": "0016.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0016_organ1_inferior_vena_cava.png",
+          "area_px": 3216
+        },
+        {
+          "name": "left adrenal gland",
+          "mask_file": "0016_organ2_left_adrenal_gland.png",
+          "area_px": 1456
+        },
+        {
+          "name": "liver",
+          "mask_file": "0016_organ3_liver.png",
+          "area_px": 117627
+        },
+        {
+          "name": "veins",
+          "mask_file": "0016_organ4_veins.png",
+          "area_px": 2384
+        },
+        {
+          "name": "spleen",
+          "mask_file": "0016_organ5_spleen.png",
+          "area_px": 21632
+        },
+        {
+          "name": "right adrenal gland",
+          "mask_file": "0016_organ6_right_adrenal_gland.png",
+          "area_px": 663
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0016_organ7_right_kidney.png",
+          "area_px": 5056
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0016_organ8_aorta.png",
+          "area_px": 2760
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0016_organ9_stomach.png",
+          "area_px": 46452
+        }
+      ]
+    },
+    {
+      "id": "0017",
+      "image_file": "0017.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0017_organ1_aorta.png",
+          "area_px": 2672
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0017_organ2_left_kidney.png",
+          "area_px": 7916
+        },
+        {
+          "name": "pancreas",
+          "mask_file": "0017_organ3_pancreas.png",
+          "area_px": 2595
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0017_organ4_right_kidney.png",
+          "area_px": 4740
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0017_organ5_inferior_vena_cava.png",
+          "area_px": 2204
+        },
+        {
+          "name": "liver",
+          "mask_file": "0017_organ6_liver.png",
+          "area_px": 5780
+        }
+      ]
+    },
+    {
+      "id": "0018",
+      "image_file": "0018.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0018_organ1_aorta.png",
+          "area_px": 2504
+        },
+        {
+          "name": "veins",
+          "mask_file": "0018_organ2_veins.png",
+          "area_px": 1252
+        },
+        {
+          "name": "liver",
+          "mask_file": "0018_organ3_liver.png",
+          "area_px": 102396
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0018_organ4_inferior_vena_cava.png",
+          "area_px": 3032
+        },
+        {
+          "name": "spleen",
+          "mask_file": "0018_organ5_spleen.png",
+          "area_px": 18592
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0018_organ6_stomach.png",
+          "area_px": 30012
+        }
+      ]
+    },
+    {
+      "id": "0019",
+      "image_file": "0019.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0019_organ1_inferior_vena_cava.png",
+          "area_px": 3344
+        },
+        {
+          "name": "spleen",
+          "mask_file": "0019_organ2_spleen.png",
+          "area_px": 1752
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0019_organ3_stomach.png",
+          "area_px": 41776
+        },
+        {
+          "name": "liver",
+          "mask_file": "0019_organ4_liver.png",
+          "area_px": 59828
+        },
+        {
+          "name": "esophagus",
+          "mask_file": "0019_organ5_esophagus.png",
+          "area_px": 2568
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0019_organ6_aorta.png",
+          "area_px": 3240
+        }
+      ]
+    },
+    {
+      "id": "0020",
+      "image_file": "0020.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "right kidney",
+          "mask_file": "0020_organ1_right_kidney.png",
+          "area_px": 7792
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0020_organ2_inferior_vena_cava.png",
+          "area_px": 2296
+        },
+        {
+          "name": "liver",
+          "mask_file": "0020_organ3_liver.png",
+          "area_px": 39316
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0020_organ4_stomach.png",
+          "area_px": 17332
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0020_organ5_aorta.png",
+          "area_px": 1840
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0020_organ6_left_kidney.png",
+          "area_px": 4960
+        }
+      ]
+    },
+    {
+      "id": "0021",
+      "image_file": "0021.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0021_organ1_inferior_vena_cava.png",
+          "area_px": 2532
+        },
+        {
+          "name": "esophagus",
+          "mask_file": "0021_organ2_esophagus.png",
+          "area_px": 2016
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0021_organ3_aorta.png",
+          "area_px": 7424
+        },
+        {
+          "name": "liver",
+          "mask_file": "0021_organ4_liver.png",
+          "area_px": 73004
+        }
+      ]
+    },
+    {
+      "id": "0022",
+      "image_file": "0022.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "right kidney",
+          "mask_file": "0022_organ1_right_kidney.png",
+          "area_px": 13238
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0022_organ2_inferior_vena_cava.png",
+          "area_px": 3160
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0022_organ3_left_kidney.png",
+          "area_px": 3044
+        },
+        {
+          "name": "liver",
+          "mask_file": "0022_organ4_liver.png",
+          "area_px": 8864
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0022_organ5_aorta.png",
+          "area_px": 1568
+        }
+      ]
+    },
+    {
+      "id": "0023",
+      "image_file": "0023.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "spleen",
+          "mask_file": "0023_organ1_spleen.png",
+          "area_px": 9956
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0023_organ2_aorta.png",
+          "area_px": 2708
+        },
+        {
+          "name": "right adrenal gland",
+          "mask_file": "0023_organ3_right_adrenal_gland.png",
+          "area_px": 528
+        },
+        {
+          "name": "liver",
+          "mask_file": "0023_organ4_liver.png",
+          "area_px": 116063
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0023_organ5_stomach.png",
+          "area_px": 42536
+        },
+        {
+          "name": "left adrenal gland",
+          "mask_file": "0023_organ6_left_adrenal_gland.png",
+          "area_px": 788
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0023_organ7_left_kidney.png",
+          "area_px": 4400
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0023_organ8_inferior_vena_cava.png",
+          "area_px": 2176
+        },
+        {
+          "name": "veins",
+          "mask_file": "0023_organ9_veins.png",
+          "area_px": 2824
+        }
+      ]
+    },
+    {
+      "id": "0024",
+      "image_file": "0024.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0024_organ1_inferior_vena_cava.png",
+          "area_px": 2480
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0024_organ2_aorta.png",
+          "area_px": 2740
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0024_organ3_left_kidney.png",
+          "area_px": 9624
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0024_organ4_right_kidney.png",
+          "area_px": 13212
+        }
+      ]
+    },
+    {
+      "id": "0025",
+      "image_file": "0025.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "stomach",
+          "mask_file": "0025_organ1_stomach.png",
+          "area_px": 30948
+        },
+        {
+          "name": "liver",
+          "mask_file": "0025_organ2_liver.png",
+          "area_px": 110228
+        },
+        {
+          "name": "pancreas",
+          "mask_file": "0025_organ3_pancreas.png",
+          "area_px": 16460
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0025_organ4_right_kidney.png",
+          "area_px": 23924
+        },
+        {
+          "name": "veins",
+          "mask_file": "0025_organ5_veins.png",
+          "area_px": 11056
+        },
+        {
+          "name": "left adrenal gland",
+          "mask_file": "0025_organ6_left_adrenal_gland.png",
+          "area_px": 744
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0025_organ7_left_kidney.png",
+          "area_px": 21730
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0025_organ8_inferior_vena_cava.png",
+          "area_px": 4112
+        },
+        {
+          "name": "spleen",
+          "mask_file": "0025_organ9_spleen.png",
+          "area_px": 9276
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0025_organ10_aorta.png",
+          "area_px": 2772
+        }
+      ]
+    },
+    {
+      "id": "0026",
+      "image_file": "0026.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0026_organ1_aorta.png",
+          "area_px": 3204
+        },
+        {
+          "name": "spleen",
+          "mask_file": "0026_organ2_spleen.png",
+          "area_px": 11244
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0026_organ3_stomach.png",
+          "area_px": 46324
+        },
+        {
+          "name": "liver",
+          "mask_file": "0026_organ4_liver.png",
+          "area_px": 106575
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0026_organ5_inferior_vena_cava.png",
+          "area_px": 1932
+        },
+        {
+          "name": "esophagus",
+          "mask_file": "0026_organ6_esophagus.png",
+          "area_px": 1740
+        }
+      ]
+    },
+    {
+      "id": "0027",
+      "image_file": "0027.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0027_organ1_aorta.png",
+          "area_px": 2184
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0027_organ2_inferior_vena_cava.png",
+          "area_px": 2672
+        }
+      ]
+    },
+    {
+      "id": "0028",
+      "image_file": "0028.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "esophagus",
+          "mask_file": "0028_organ1_esophagus.png",
+          "area_px": 1236
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0028_organ2_aorta.png",
+          "area_px": 17068
+        }
+      ]
+    },
+    {
+      "id": "0029",
+      "image_file": "0029.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "left kidney",
+          "mask_file": "0029_organ1_left_kidney.png",
+          "area_px": 18788
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0029_organ2_stomach.png",
+          "area_px": 40620
+        },
+        {
+          "name": "veins",
+          "mask_file": "0029_organ3_veins.png",
+          "area_px": 7820
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0029_organ4_aorta.png",
+          "area_px": 3736
+        },
+        {
+          "name": "pancreas",
+          "mask_file": "0029_organ5_pancreas.png",
+          "area_px": 5476
+        },
+        {
+          "name": "spleen",
+          "mask_file": "0029_organ6_spleen.png",
+          "area_px": 18372
+        },
+        {
+          "name": "left adrenal gland",
+          "mask_file": "0029_organ7_left_adrenal_gland.png",
+          "area_px": 1244
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0029_organ8_inferior_vena_cava.png",
+          "area_px": 3884
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0029_organ9_right_kidney.png",
+          "area_px": 11048
+        },
+        {
+          "name": "right adrenal gland",
+          "mask_file": "0029_organ10_right_adrenal_gland.png",
+          "area_px": 1108
+        },
+        {
+          "name": "liver",
+          "mask_file": "0029_organ11_liver.png",
+          "area_px": 135456
+        }
+      ]
+    },
+    {
+      "id": "0030",
+      "image_file": "0030.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0030_organ1_inferior_vena_cava.png",
+          "area_px": 2724
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0030_organ2_aorta.png",
+          "area_px": 1736
+        },
+        {
+          "name": "liver",
+          "mask_file": "0030_organ3_liver.png",
+          "area_px": 30304
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0030_organ4_right_kidney.png",
+          "area_px": 1312
+        }
+      ]
+    },
+    {
+      "id": "0031",
+      "image_file": "0031.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "liver",
+          "mask_file": "0031_organ1_liver.png",
+          "area_px": 107827
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0031_organ2_stomach.png",
+          "area_px": 42792
+        },
+        {
+          "name": "left adrenal gland",
+          "mask_file": "0031_organ3_left_adrenal_gland.png",
+          "area_px": 1400
+        },
+        {
+          "name": "spleen",
+          "mask_file": "0031_organ4_spleen.png",
+          "area_px": 21592
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0031_organ5_inferior_vena_cava.png",
+          "area_px": 3152
+        },
+        {
+          "name": "veins",
+          "mask_file": "0031_organ6_veins.png",
+          "area_px": 5444
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0031_organ7_aorta.png",
+          "area_px": 2772
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0031_organ8_right_kidney.png",
+          "area_px": 9224
+        },
+        {
+          "name": "pancreas",
+          "mask_file": "0031_organ9_pancreas.png",
+          "area_px": 2028
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0031_organ10_left_kidney.png",
+          "area_px": 560
+        },
+        {
+          "name": "right adrenal gland",
+          "mask_file": "0031_organ11_right_adrenal_gland.png",
+          "area_px": 1012
+        }
+      ]
+    },
+    {
+      "id": "0032",
+      "image_file": "0032.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "spleen",
+          "mask_file": "0032_organ1_spleen.png",
+          "area_px": 3888
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0032_organ2_inferior_vena_cava.png",
+          "area_px": 2556
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0032_organ3_stomach.png",
+          "area_px": 18868
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0032_organ4_right_kidney.png",
+          "area_px": 14596
+        },
+        {
+          "name": "pancreas",
+          "mask_file": "0032_organ5_pancreas.png",
+          "area_px": 8116
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0032_organ6_aorta.png",
+          "area_px": 5528
+        },
+        {
+          "name": "veins",
+          "mask_file": "0032_organ7_veins.png",
+          "area_px": 3256
+        },
+        {
+          "name": "liver",
+          "mask_file": "0032_organ8_liver.png",
+          "area_px": 65504
+        },
+        {
+          "name": "left adrenal gland",
+          "mask_file": "0032_organ9_left_adrenal_gland.png",
+          "area_px": 1368
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0032_organ10_left_kidney.png",
+          "area_px": 15784
+        }
+      ]
+    },
+    {
+      "id": "0033",
+      "image_file": "0033.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "esophagus",
+          "mask_file": "0033_organ1_esophagus.png",
+          "area_px": 1532
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0033_organ2_aorta.png",
+          "area_px": 3196
+        },
+        {
+          "name": "liver",
+          "mask_file": "0033_organ3_liver.png",
+          "area_px": 19876
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0033_organ4_inferior_vena_cava.png",
+          "area_px": 3880
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0033_organ5_stomach.png",
+          "area_px": 12052
+        }
+      ]
+    },
+    {
+      "id": "0034",
+      "image_file": "0034.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0034_organ1_aorta.png",
+          "area_px": 2468
+        },
+        {
+          "name": "esophagus",
+          "mask_file": "0034_organ2_esophagus.png",
+          "area_px": 1120
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0034_organ3_inferior_vena_cava.png",
+          "area_px": 3140
+        },
+        {
+          "name": "liver",
+          "mask_file": "0034_organ4_liver.png",
+          "area_px": 16752
+        }
+      ]
+    },
+    {
+      "id": "0035",
+      "image_file": "0035.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "liver",
+          "mask_file": "0035_organ1_liver.png",
+          "area_px": 36408
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0035_organ2_inferior_vena_cava.png",
+          "area_px": 2164
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0035_organ3_left_kidney.png",
+          "area_px": 2356
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0035_organ4_aorta.png",
+          "area_px": 1780
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0035_organ5_stomach.png",
+          "area_px": 7620
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0035_organ6_right_kidney.png",
+          "area_px": 4892
+        }
+      ]
+    },
+    {
+      "id": "0036",
+      "image_file": "0036.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0036_organ1_aorta.png",
+          "area_px": 2700
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0036_organ2_inferior_vena_cava.png",
+          "area_px": 2056
+        }
+      ]
+    },
+    {
+      "id": "0037",
+      "image_file": "0037.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0037_organ1_aorta.png",
+          "area_px": 3012
+        },
+        {
+          "name": "esophagus",
+          "mask_file": "0037_organ2_esophagus.png",
+          "area_px": 1272
+        }
+      ]
+    },
+    {
+      "id": "0038",
+      "image_file": "0038.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0038_organ1_aorta.png",
+          "area_px": 1576
+        },
+        {
+          "name": "stomach",
+          "mask_file": "0038_organ2_stomach.png",
+          "area_px": 18240
+        },
+        {
+          "name": "pancreas",
+          "mask_file": "0038_organ3_pancreas.png",
+          "area_px": 4952
+        },
+        {
+          "name": "gallbladder",
+          "mask_file": "0038_organ4_gallbladder.png",
+          "area_px": 2064
+        },
+        {
+          "name": "liver",
+          "mask_file": "0038_organ5_liver.png",
+          "area_px": 59952
+        },
+        {
+          "name": "right kidney",
+          "mask_file": "0038_organ6_right_kidney.png",
+          "area_px": 5344
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0038_organ7_left_kidney.png",
+          "area_px": 15376
+        },
+        {
+          "name": "right adrenal gland",
+          "mask_file": "0038_organ8_right_adrenal_gland.png",
+          "area_px": 516
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0038_organ9_inferior_vena_cava.png",
+          "area_px": 3296
+        }
+      ]
+    },
+    {
+      "id": "0039",
+      "image_file": "0039.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "esophagus",
+          "mask_file": "0039_organ1_esophagus.png",
+          "area_px": 1364
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0039_organ2_aorta.png",
+          "area_px": 13312
+        }
+      ]
+    },
+    {
+      "id": "0040",
+      "image_file": "0040.png",
+      "source_dataset": "BTCV",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "right kidney",
+          "mask_file": "0040_organ1_right_kidney.png",
+          "area_px": 7036
+        },
+        {
+          "name": "inferior vena cava",
+          "mask_file": "0040_organ2_inferior_vena_cava.png",
+          "area_px": 2176
+        },
+        {
+          "name": "liver",
+          "mask_file": "0040_organ3_liver.png",
+          "area_px": 8616
+        },
+        {
+          "name": "pancreas",
+          "mask_file": "0040_organ4_pancreas.png",
+          "area_px": 1775
+        },
+        {
+          "name": "aorta",
+          "mask_file": "0040_organ5_aorta.png",
+          "area_px": 2724
+        },
+        {
+          "name": "left kidney",
+          "mask_file": "0040_organ6_left_kidney.png",
+          "area_px": 10932
+        }
+      ]
+    },
+    {
+      "id": "0041",
+      "image_file": "0041.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0041_organ1_public_symphysis.png",
+          "area_px": 18256
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0041_organ2_fetal_head.png",
+          "area_px": 202880
+        }
+      ]
+    },
+    {
+      "id": "0042",
+      "image_file": "0042.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0042_organ1_public_symphysis.png",
+          "area_px": 17264
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0042_organ2_fetal_head.png",
+          "area_px": 123184
+        }
+      ]
+    },
+    {
+      "id": "0043",
+      "image_file": "0043.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0043_organ1_fetal_head.png",
+          "area_px": 134656
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0043_organ2_public_symphysis.png",
+          "area_px": 18944
+        }
+      ]
+    },
+    {
+      "id": "0044",
+      "image_file": "0044.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0044_organ1_fetal_head.png",
+          "area_px": 247520
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0044_organ2_public_symphysis.png",
+          "area_px": 29392
+        }
+      ]
+    },
+    {
+      "id": "0045",
+      "image_file": "0045.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0045_organ1_public_symphysis.png",
+          "area_px": 19024
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0045_organ2_fetal_head.png",
+          "area_px": 137840
+        }
+      ]
+    },
+    {
+      "id": "0046",
+      "image_file": "0046.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0046_organ1_fetal_head.png",
+          "area_px": 113616
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0046_organ2_public_symphysis.png",
+          "area_px": 14240
+        }
+      ]
+    },
+    {
+      "id": "0047",
+      "image_file": "0047.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0047_organ1_public_symphysis.png",
+          "area_px": 13712
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0047_organ2_fetal_head.png",
+          "area_px": 123968
+        }
+      ]
+    },
+    {
+      "id": "0048",
+      "image_file": "0048.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0048_organ1_public_symphysis.png",
+          "area_px": 19024
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0048_organ2_fetal_head.png",
+          "area_px": 136080
+        }
+      ]
+    },
+    {
+      "id": "0049",
+      "image_file": "0049.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0049_organ1_fetal_head.png",
+          "area_px": 125280
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0049_organ2_public_symphysis.png",
+          "area_px": 13216
+        }
+      ]
+    },
+    {
+      "id": "0050",
+      "image_file": "0050.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0050_organ1_public_symphysis.png",
+          "area_px": 17936
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0050_organ2_fetal_head.png",
+          "area_px": 127984
+        }
+      ]
+    },
+    {
+      "id": "0051",
+      "image_file": "0051.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0051_organ1_fetal_head.png",
+          "area_px": 252960
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0051_organ2_public_symphysis.png",
+          "area_px": 32480
+        }
+      ]
+    },
+    {
+      "id": "0052",
+      "image_file": "0052.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0052_organ1_public_symphysis.png",
+          "area_px": 22656
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0052_organ2_fetal_head.png",
+          "area_px": 228352
+        }
+      ]
+    },
+    {
+      "id": "0053",
+      "image_file": "0053.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0053_organ1_fetal_head.png",
+          "area_px": 134736
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0053_organ2_public_symphysis.png",
+          "area_px": 19152
+        }
+      ]
+    },
+    {
+      "id": "0054",
+      "image_file": "0054.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0054_organ1_public_symphysis.png",
+          "area_px": 18224
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0054_organ2_fetal_head.png",
+          "area_px": 128384
+        }
+      ]
+    },
+    {
+      "id": "0055",
+      "image_file": "0055.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0055_organ1_fetal_head.png",
+          "area_px": 123216
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0055_organ2_public_symphysis.png",
+          "area_px": 17696
+        }
+      ]
+    },
+    {
+      "id": "0056",
+      "image_file": "0056.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0056_organ1_public_symphysis.png",
+          "area_px": 18224
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0056_organ2_fetal_head.png",
+          "area_px": 128384
+        }
+      ]
+    },
+    {
+      "id": "0057",
+      "image_file": "0057.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0057_organ1_public_symphysis.png",
+          "area_px": 21536
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0057_organ2_fetal_head.png",
+          "area_px": 244528
+        }
+      ]
+    },
+    {
+      "id": "0058",
+      "image_file": "0058.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0058_organ1_fetal_head.png",
+          "area_px": 127376
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0058_organ2_public_symphysis.png",
+          "area_px": 18352
+        }
+      ]
+    },
+    {
+      "id": "0059",
+      "image_file": "0059.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0059_organ1_fetal_head.png",
+          "area_px": 241792
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0059_organ2_public_symphysis.png",
+          "area_px": 32016
+        }
+      ]
+    },
+    {
+      "id": "0060",
+      "image_file": "0060.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0060_organ1_public_symphysis.png",
+          "area_px": 17264
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0060_organ2_fetal_head.png",
+          "area_px": 123360
+        }
+      ]
+    },
+    {
+      "id": "0061",
+      "image_file": "0061.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0061_organ1_fetal_head.png",
+          "area_px": 245232
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0061_organ2_public_symphysis.png",
+          "area_px": 29120
+        }
+      ]
+    },
+    {
+      "id": "0062",
+      "image_file": "0062.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0062_organ1_fetal_head.png",
+          "area_px": 124272
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0062_organ2_public_symphysis.png",
+          "area_px": 13760
+        }
+      ]
+    },
+    {
+      "id": "0063",
+      "image_file": "0063.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0063_organ1_fetal_head.png",
+          "area_px": 123008
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0063_organ2_public_symphysis.png",
+          "area_px": 17120
+        }
+      ]
+    },
+    {
+      "id": "0064",
+      "image_file": "0064.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0064_organ1_public_symphysis.png",
+          "area_px": 18224
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0064_organ2_fetal_head.png",
+          "area_px": 128144
+        }
+      ]
+    },
+    {
+      "id": "0065",
+      "image_file": "0065.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "public symphysis",
+          "mask_file": "0065_organ1_public_symphysis.png",
+          "area_px": 19296
+        },
+        {
+          "name": "fetal head",
+          "mask_file": "0065_organ2_fetal_head.png",
+          "area_px": 135392
+        }
+      ]
+    },
+    {
+      "id": "0066",
+      "image_file": "0066.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0066_organ1_fetal_head.png",
+          "area_px": 123360
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0066_organ2_public_symphysis.png",
+          "area_px": 17264
+        }
+      ]
+    },
+    {
+      "id": "0067",
+      "image_file": "0067.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0067_organ1_fetal_head.png",
+          "area_px": 127008
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0067_organ2_public_symphysis.png",
+          "area_px": 14176
+        }
+      ]
+    },
+    {
+      "id": "0068",
+      "image_file": "0068.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0068_organ1_fetal_head.png",
+          "area_px": 190272
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0068_organ2_public_symphysis.png",
+          "area_px": 19504
+        }
+      ]
+    },
+    {
+      "id": "0069",
+      "image_file": "0069.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0069_organ1_fetal_head.png",
+          "area_px": 255968
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0069_organ2_public_symphysis.png",
+          "area_px": 30160
+        }
+      ]
+    },
+    {
+      "id": "0070",
+      "image_file": "0070.png",
+      "source_dataset": "FH-PS-AOP",
+      "modality": "ultrasound",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "fetal head",
+          "mask_file": "0070_organ1_fetal_head.png",
+          "area_px": 123040
+        },
+        {
+          "name": "public symphysis",
+          "mask_file": "0070_organ2_public_symphysis.png",
+          "area_px": 14608
+        }
+      ]
+    },
+    {
+      "id": "0071",
+      "image_file": "0071.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0071_organ1_aorta.png",
+          "area_px": 1290
+        }
+      ]
+    },
+    {
+      "id": "0072",
+      "image_file": "0072.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0072_organ1_aorta.png",
+          "area_px": 2076
+        }
+      ]
+    },
+    {
+      "id": "0073",
+      "image_file": "0073.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0073_organ1_aorta.png",
+          "area_px": 612
+        }
+      ]
+    },
+    {
+      "id": "0074",
+      "image_file": "0074.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0074_organ1_aorta.png",
+          "area_px": 1270
+        }
+      ]
+    },
+    {
+      "id": "0075",
+      "image_file": "0075.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0075_organ1_aorta.png",
+          "area_px": 1888
+        }
+      ]
+    },
+    {
+      "id": "0076",
+      "image_file": "0076.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0076_organ1_aorta.png",
+          "area_px": 2594
+        }
+      ]
+    },
+    {
+      "id": "0077",
+      "image_file": "0077.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0077_organ1_aorta.png",
+          "area_px": 1824
+        }
+      ]
+    },
+    {
+      "id": "0078",
+      "image_file": "0078.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0078_organ1_aorta.png",
+          "area_px": 2484
+        }
+      ]
+    },
+    {
+      "id": "0079",
+      "image_file": "0079.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0079_organ1_aorta.png",
+          "area_px": 2764
+        }
+      ]
+    },
+    {
+      "id": "0080",
+      "image_file": "0080.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0080_organ1_aorta.png",
+          "area_px": 14536
+        }
+      ]
+    },
+    {
+      "id": "0081",
+      "image_file": "0081.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0081_organ1_aorta.png",
+          "area_px": 1508
+        }
+      ]
+    },
+    {
+      "id": "0082",
+      "image_file": "0082.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0082_organ1_aorta.png",
+          "area_px": 2128
+        }
+      ]
+    },
+    {
+      "id": "0083",
+      "image_file": "0083.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0083_organ1_aorta.png",
+          "area_px": 7700
+        }
+      ]
+    },
+    {
+      "id": "0084",
+      "image_file": "0084.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0084_organ1_aorta.png",
+          "area_px": 532
+        }
+      ]
+    },
+    {
+      "id": "0085",
+      "image_file": "0085.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0085_organ1_aorta.png",
+          "area_px": 2747
+        }
+      ]
+    },
+    {
+      "id": "0086",
+      "image_file": "0086.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0086_organ1_aorta.png",
+          "area_px": 1310
+        }
+      ]
+    },
+    {
+      "id": "0087",
+      "image_file": "0087.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0087_organ1_aorta.png",
+          "area_px": 10646
+        }
+      ]
+    },
+    {
+      "id": "0088",
+      "image_file": "0088.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0088_organ1_aorta.png",
+          "area_px": 2787
+        }
+      ]
+    },
+    {
+      "id": "0089",
+      "image_file": "0089.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0089_organ1_aorta.png",
+          "area_px": 10090
+        }
+      ]
+    },
+    {
+      "id": "0090",
+      "image_file": "0090.png",
+      "source_dataset": "aorta",
+      "modality": "CT-abdomen",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "aorta",
+          "mask_file": "0090_organ1_aorta.png",
+          "area_px": 8884
+        }
+      ]
+    },
+    {
+      "id": "0091",
+      "image_file": "0091.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "COVID-19 infection",
+          "mask_file": "0091_organ1_COVID-19_infection.png",
+          "area_px": 50020
+        }
+      ]
+    },
+    {
+      "id": "0092",
+      "image_file": "0092.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "COVID-19 infection",
+          "mask_file": "0092_organ1_COVID-19_infection.png",
+          "area_px": 7998
+        }
+      ]
+    },
+    {
+      "id": "0093",
+      "image_file": "0093.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "COVID-19 infection",
+          "mask_file": "0093_organ1_COVID-19_infection.png",
+          "area_px": 87729
+        }
+      ]
+    },
+    {
+      "id": "0094",
+      "image_file": "0094.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "COVID-19 infection",
+          "mask_file": "0094_organ1_COVID-19_infection.png",
+          "area_px": 11368
+        }
+      ]
+    },
+    {
+      "id": "0095",
+      "image_file": "0095.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "COVID-19 infection",
+          "mask_file": "0095_organ1_COVID-19_infection.png",
+          "area_px": 104709
+        }
+      ]
+    },
+    {
+      "id": "0096",
+      "image_file": "0096.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "COVID-19 infection",
+          "mask_file": "0096_organ1_COVID-19_infection.png",
+          "area_px": 25955
+        }
+      ]
+    },
+    {
+      "id": "0097",
+      "image_file": "0097.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "COVID-19 infection",
+          "mask_file": "0097_organ1_COVID-19_infection.png",
+          "area_px": 8280
+        }
+      ]
+    },
+    {
+      "id": "0098",
+      "image_file": "0098.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "COVID-19 infection",
+          "mask_file": "0098_organ1_COVID-19_infection.png",
+          "area_px": 6120
+        }
+      ]
+    },
+    {
+      "id": "0099",
+      "image_file": "0099.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "COVID-19 infection",
+          "mask_file": "0099_organ1_COVID-19_infection.png",
+          "area_px": 89583
+        }
+      ]
+    },
+    {
+      "id": "0100",
+      "image_file": "0100.png",
+      "source_dataset": "COVID-19_CT",
+      "modality": "CT-lung",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "organs": [
+        {
+          "name": "COVID-19 infection",
+          "mask_file": "0100_organ1_COVID-19_infection.png",
+          "area_px": 10808
+        }
+      ]
+    }
+  ]
+}

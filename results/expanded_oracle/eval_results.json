@@ -1,0 +1,1010 @@
+{
+  "results": [
+    {
+      "id": "0001",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "above and right",
+      "pred_position": "above and right",
+      "position_correct": true
+    },
+    {
+      "id": "0002",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0003",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0004",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0005",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0006",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "above and right",
+      "pred_position": "above and right",
+      "position_correct": true
+    },
+    {
+      "id": "0007",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0008",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0009",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0010",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0011",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0012",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0013",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0014",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0015",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0016",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0017",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "above and right",
+      "pred_position": "above and right",
+      "position_correct": true
+    },
+    {
+      "id": "0018",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "above and right",
+      "pred_position": "above and right",
+      "position_correct": true
+    },
+    {
+      "id": "0019",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0020",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0021",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0022",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0023",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0024",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0025",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0026",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0027",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0028",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "above and right",
+      "pred_position": "above and right",
+      "position_correct": true
+    },
+    {
+      "id": "0029",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0030",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0031",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0032",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0033",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0034",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0035",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0036",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0037",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0038",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0039",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0040",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0041",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0042",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0043",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0044",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0045",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "above and right",
+      "pred_position": "above and right",
+      "position_correct": true
+    },
+    {
+      "id": "0046",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0047",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0048",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0049",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "below and right",
+      "pred_position": "below and right",
+      "position_correct": true
+    },
+    {
+      "id": "0050",
+      "source": "COVID-19_CT",
+      "gt_contained": false,
+      "pred_contained": false,
+      "containment_correct": true,
+      "gt_position": "right",
+      "pred_position": "right",
+      "position_correct": true
+    },
+    {
+      "id": "0051",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0052",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0053",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0054",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0055",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0056",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0057",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0058",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0059",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0060",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0061",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0062",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0063",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0064",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0065",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0066",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0067",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0068",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0069",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0070",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0071",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0072",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0073",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0074",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0075",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0076",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0077",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0078",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0079",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0080",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0081",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0082",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0083",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0084",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0085",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0086",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0087",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0088",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0089",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0090",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0091",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0092",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0093",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0094",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0095",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0096",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0097",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0098",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0099",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    },
+    {
+      "id": "0100",
+      "source": "LGG",
+      "gt_contained": true,
+      "pred_contained": true,
+      "containment_correct": true,
+      "gt_position": "inside",
+      "pred_position": "inside",
+      "position_correct": true
+    }
+  ],
+  "summary": {
+    "experiment": "Oracle (GT masks)",
+    "containment_accuracy": 1.0,
+    "position_accuracy": 1.0,
+    "n": 100
+  }
+}

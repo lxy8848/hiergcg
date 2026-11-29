@@ -1,0 +1,602 @@
+[
+  {
+    "id": "0001",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0002",
+    "text": "no findings. no pathological increase in wall thickness was detected in the thoracic esophagus.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0003",
+    "text": "wall thickness, nonspecific appearance, atelectasis, cholecystitis. the wall thickness has increased and the atelectasis described in the lower lobe of the right lung is nonspecific. the outlook is compatible with cholecystitis.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0004",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0005",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0006",
+    "text": "calcific atheroma plaques. calcific atheroma plaques are observed in the aorta and coronary arteries.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0007",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0008",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0009",
+    "text": "crazy paving appearance, consolidation. consolidation and crazy paving appearance are observed in the lower lobe of the right lung.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0010",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0011",
+    "text": "no findings. no pathological increase in wall thickness was detected in the thoracic esophagus.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0012",
+    "text": "consolidation. consolidation is observed in the upper lobe of the left lung.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0013",
+    "text": ". covid-19 infection. in the case with follow-up due to covid-19 infection, the findings in the right lung lower lobe superior segment and the appearance of the stent are observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0014",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0015",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0016",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0017",
+    "text": "no findings. no pathological increase in wall thickness was detected in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0018",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0019",
+    "text": "infection. in the previous examination, the finding in the lower lobe of the left lung was observed as a single lesion in the basal segment in the peripheral area. in the current examination, it is observed that the finding observed in the lower lobe of the left lung has decreased significantly.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0020",
+    "text": "subcortical lymph nodes of 13x8 mm. subcortical lymph nodes of 13x8 mm are observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0021",
+    "text": ".5 mm diameter nodule. in addition, a 0.5 mm diameter nodule is observed in the anterior segment of the upper lobe of the right lung.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0022",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0023",
+    "text": "appearance, ground-glass-like density increases. appearance is nonspecific. ground-glass-like density increases are observed in the periphery of the lower lobe of the right lung.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0024",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0025",
+    "text": "nodular consolidation areas. in addition, nodular consolidation areas were observed in the upper lobe and lower lobe of the right lung.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0026",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0027",
+    "text": "no findings. no dilatation was detected in the thoracic aorta.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0028",
+    "text": "consolidation areas, reticulonodular density increases. consolidation areas and reticulonodular density increases are observed in the upper lobe posterior and lower lobe superior segments of the right lung, and in the upper lobe posterior and lingular segments of the left lung.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0029",
+    "text": "reticulonodular consolidations, atelectatic changes, pneumonic infiltration. in the evaluation of both lung parenchyma; in the superior and basal segments of the right lung lower lobe, atelectatic changes in the form of thick bands are observed, and an area of pneumonic infiltration is observed. similar but smaller reticulonodular consolidations are observed in the left lung lower lobe superior segment and upper lobe posterior segment.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0030",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0031",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0032",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0033",
+    "text": "no findings. no pathological increase in wall thickness was detected in the thoracic esophagus.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0034",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0035",
+    "text": "nodular consolidation areas, bronchiectatic changes, ground-glass appearances. in the upper lobe of the right lung, there are nodular consolidation areas and accompanying bronchiectatic changes and ground-glass appearances.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0036",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0037",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0038",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0039",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0040",
+    "text": "consolidationations. consolidationations are observed in the upper lobe posterior and lower lobe of the right lung.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0041",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0042",
+    "text": "subcortical lymph nodes with a diameter of 10 mm. subcortical lymph nodes with a diameter of 10 mm are observed in the right upper-lower paratracheal localization.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0043",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0044",
+    "text": "crazy paving pattern, consolidation areas, air bronchograms. in the right lung upper lobe posterior segment, lower lobe superior segment, and left lung lower lobe, consolidation areas in crazy paving pattern accompanied by air bronchograms are observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0045",
+    "text": "pericardial effusion. pericardial effusion-thickening was not observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0046",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0047",
+    "text": "no findings. no pathological wall thickness increase was observed in the esophagus within the sections.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0048",
+    "text": "calcific atheroma plaques. calcific atheroma plaques are observed in the aorta and coronary arteries.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0049",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0050",
+    "text": "consolidation areas. consolidation areas are observed in the upper lobe posterior segment and lower lobe of the right lung.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0051",
+    "text": "a millimetric nodular appearance. a millimetric nodular appearance is observed in the posterior of the right lower lobe.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0052",
+    "text": "newly developed nodular lesions. in the current examination, newly developed nodular lesions measuring 11x10 mm in the lower lobe posterobasal segment on the left and 8.5x7.5 mm in the upper lobe anterior segment on the right are observed in the newly developed apart patient.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0053",
+    "text": "hyperdense appearances, band atelectasis. in the evaluation of both lung parenchyma; hyperdense appearances evaluated in favor of band atelectasis are observed in the left lung upper lobe lingular segment and lower lobe superior segment.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0054",
+    "text": "calcific atheroma plaques. calcific atheroma plaques are observed in the aorta and coronary arteries.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0055",
+    "text": "inenaorta, aneurysmatic dilatation, thick-walled heterogeneous cavitary lesion. the diameter of the ascending aorta was 42 mm and the diameter of the aortic arch was 31 mm. the diameter of the thoracic aorta is 33 mm and it shows aneurysmatic dilatation. a thick-walled heterogeneous cavitary lesion measuring 36x30 mm is observed in the distal part of the aneurysm, which partially enters the image.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0056",
+    "text": ".6x3.5 mm nodule. a 0.6x3.5 mm nodule was observed in the superior segment of the right lung lower lobe.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0057",
+    "text": "increases in density. in the upper abdominal organs included in the sections, there are increases in density consistent with edema in the periportal, perisplenic, and periceliac area.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0058",
+    "text": "a few non-enhancing lymph nodes in the right upper-lower paratracheal area. a few non-enhancing lymph nodes are observed in the right upper-lower paratracheal area.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0059",
+    "text": "areas of increased density, primary mass. in the right lung, areas of increased density consistent with sequelae in the lower lobe basal segments are observed, and it was learned that the primary mass was a primary mass from which the metastatic mass was observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0060",
+    "text": "passive atelectatic changes. passive atelectatic changes were observed in the right lung middle lobe medial and left lung upper lobe inferior lingular segment.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0061",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant tumoral wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0062",
+    "text": "right side lower paratracheal and right hilar calcified lymph nodes. right side lower paratracheal and right hilar calcified lymph nodes were observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0063",
+    "text": "in",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0064",
+    "text": "mass. in the evaluation of the upper abdominal organs included in the sections, a mass of approximately 38x32 mm in size with irregular borders is observed in the left adrenal gland.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0065",
+    "text": "in this neighborhood, there is a focal ground-glass-like density increase in the right adrenal. in this neighborhood, there is a focal ground-glass-like density increase in the right adrenal.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0066",
+    "text": "hyperdense appearances. in the lower lobe of the right lung, hyperdense appearances are observed in the peripheral area, which can hardly be distinguished from the parenchyma.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0067",
+    "text": "hypodense lesion. in the upper abdominal sections in the study area; a hypodense lesion with a diameter of 12 mm was observed in the right kidney (cyst?).",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0068",
+    "text": "primary mass. the primary mass of the patient is observed in the right lung upper lobe apical segment, posterior segment, and lower lobe superior segment.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0069",
+    "text": "diffuse, interlobular septal thickenings, peripheral ground glass areas. peripheral ground glass areas and diffuse interlobular septal thickenings were observed in the lower lobe of the right lung.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0070",
+    "text": "mass. in the evaluation of the upper abdominal organs included in the sections, a mass is observed in the right adrenal gland with the longest diameter of approximately 30 mm.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0071",
+    "text": "right-located hypodense lesion. in the upper abdominal sections, the right-located hypodense lesion is stable.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0072",
+    "text": "no findings. no space-occupying lesion was detected in the liver that entered the cross-sectional area.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0073",
+    "text": "right-located hypodense low-density lesion. in the upper abdominal sections in the study area; right-located hypodense low-density lesion with a diameter of 15 mm in the middle zone of the right kidney and 13 mm in diameter in the lower pole of the left kidney was observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0074",
+    "text": "calcified atheroma plaques. calcified atheroma plaques are observed on the walls of the coronary vascular structures.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0075",
+    "text": "heterogeneous, hypodense areas. in the evaluation of both lung parenchyma; in the right lung, hypodense areas with lobulated contours and heterogeneous sizes, the largest of which is 15.5 mm in diameter, are observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0076",
+    "text": "mass. in the evaluation of the upper abdominal organs included in the sections, a mass is observed in the right adrenal gland with the longest diameter of approximately 30 mm.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0077",
+    "text": "ground-glass appearances. in addition, there are minimal ground-glass appearances in the right lung upper lobe posterior segment and left lung lower lobe superior segment.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0078",
+    "text": "diffuse consistent, linear interlobular septal thickenings. when examined in the lung parenchyma window; diffuse consistent, linear interlobular septal thickenings were observed in the left lung upper lobe inferior lingular segment, right lung middle lobe lateral segment and both lung lower lobe basal segments.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0079",
+    "text": "right sidev axial shaped lesion. in the evaluation of the upper abdominal organs included in the sections, a right sidev axial shaped lesion with a diameter of 13 mm is observed in the right adrenal gland.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0080",
+    "text": "right side lower paratracheal millimetric lymph node. right side lower paratracheal millimetric lymph node is observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0081",
+    "text": "secondary microcalcification, fat densities. in the upper abdominal sections, there are 17 mm in diameter in the left adrenal gland and 16 mm in diameter in the medial crus of the right adrenal gland, with millimetric-sized fat densities evaluated in favor of secondary microcalcification.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0082",
+    "text": "calcified lymph nodes. calcified lymph nodes were observed in the right upper-lower paratracheal localization.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0083",
+    "text": "no findings. thoracic esophagus calibration was normal and no significant pathological wall thickening was detected.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0084",
+    "text": "hyperdense nodular appearance. a hyperdense nodular appearance with a diameter of approximately 1 cm is observed in the posterior part of the right kidney in the middle part (hemorrhagic cyst?).",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0085",
+    "text": "leftal larger than normal. leftal larger than normal, measuring 44 mm in the craniocaudal axis, and measuring up to 28 mm in the craniocaudal axis in the axial sections, is observed in the upper abdominal organs included in the sections.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0086",
+    "text": "diffuse wall thickening. diffuse wall thickening is observed in the perigastric area and is also present in the previous examination of the patient.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0087",
+    "text": "consolidative area. consolidative area is observed in the consolidative area in the right lung lower lobe superior segment.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0088",
+    "text": "no findings. no space-occupying lesion was detected in the liver that entered the cross-sectional area.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0089",
+    "text": "calcific. the left lobe of the liver is calcific.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0090",
+    "text": "right side lower paratracheal and right hilar calcified lymph nodes. right side lower paratracheal and right hilar calcified lymph nodes were observed.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0091",
+    "text": "parenchymal calcification. in the upper abdominal sections in the study area; parenchymal calcification was observed in the right adrenal gland.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0092",
+    "text": "mass. in the sections passing through the upper part of the abdomen, a mass of approximately 10x8.5 cm in size, consistent with an adenocarcinoma, is observed in the left adrenal gland localization, which partially enters the examination area.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0093",
+    "text": "right side lower paratracheal and right hilar calcified lymph nodes. right side lower paratracheal and right hilar calcified lymph nodes were observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0094",
+    "text": "fluid. fluid is observed in the perihepatic and perisplenic areas.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0095",
+    "text": "infiltrative mass. in the case followed up due to infiltrative mass, it was understood that the right lower lobe of the lung was not ventilated.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0096",
+    "text": "right side lower paratracheal and right side lower paratracheal millimetric lymph nodes. right side lower paratracheal and right side lower paratracheal millimetric lymph nodes are observed.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0097",
+    "text": "no findings. no space-occupying lesion was detected in the liver that entered the cross-sectional area.",
+    "n_masks": 0,
+    "organ_found": true
+  },
+  {
+    "id": "0098",
+    "text": "mass. in the upper abdominal sections; a mass measuring 113x85 mm in the widest part of the right and left lobes of the liver, and in the axial sections, which partially enter the image, is observed.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0099",
+    "text": "subsegmental atelectasis. subsegmental atelectasis is observed in the middle lobe of the right lung and the lingular segment of the left lung.",
+    "n_masks": 1,
+    "organ_found": true
+  },
+  {
+    "id": "0100",
+    "text": "a few non-specific lymph nodes with a short diameter of less than 1 cm. a few non-specific lymph nodes with a short diameter of less than 1 cm were observed in the right upper-lower paratracheal area.",
+    "n_masks": 1,
+    "organ_found": true
+  }
+]
